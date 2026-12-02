@@ -1,0 +1,22 @@
+# --- Ekran görüntüleri / OCR yaprakları: depo dışı (48 MB + 45 MB) ---
+taberi_V_yeni/
+taberi_V_tarama/
+scratch_pdf/
+
+# --- Eski sürümler: yalnız en güncel teslim tutulur ---
+teslim/Tez426_*
+teslim/Tez428_v9.[0-8]*
+teslim/Tez428_v9.9*
+teslim/Tez428_v9.10*
+
+# --- Geçici ---
+__pycache__/
+*.pyc
+.node_modules/
+node_modules/
+.DS_Store
+
+# --- Onbellek ---
+.cache/
+.local/
+*.egg-info/

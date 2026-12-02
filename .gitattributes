@@ -1,0 +1,15 @@
+# Metin dosyaları: satır sonu normalizasyonu, diff okunabilirliği
+*.md      text eol=lf
+*.py      text eol=lf
+*.mjs     text eol=lf
+*.sh      text eol=lf
+*.json    text eol=lf
+
+# İkili belgeler: git dokunmasın
+*.pdf     binary
+*.docx    binary
+*.png     binary
+*.jpg     binary
+
+# GitHub dil istatistiği: tez markdown sayılmasın
+*.md      linguist-documentation

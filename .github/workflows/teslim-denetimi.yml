@@ -1,0 +1,47 @@
+name: teslim denetimi
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  dipnot:
+    name: Dipnot bütünlüğü
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Dipnot denetimi
+        run: python3 tools/check_footnotes.py "teslim/Biat Ayrımı İşlenmiş Tez 428.md"
+
+  insa:
+    name: PDF/DOCX yeniden üretilebiliyor mu
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Bağımlılıklar
+        run: pip install reportlab arabic_reshaper python-bidi python-docx pypdf fonttools pymupdf
+      - name: PDF
+        run: python3 build_pdf.py "teslim/Biat Ayrımı İşlenmiş Tez 428.md" /tmp/out.pdf
+      - name: DOCX
+        run: python3 build_docx.py "teslim/Biat Ayrımı İşlenmiş Tez 428.md" /tmp/out.docx
+      - name: Kötü glif / kaçak markdown kontrolü
+        run: |
+          python3 - <<'PY'
+          import pymupdf, sys
+          d = pymupdf.open("/tmp/out.pdf")
+          metin = "".join(p.get_text() for p in d)
+          bozuk = [i+1 for i, p in enumerate(d)
+                   if "\ufffd" in p.get_text() or "\ufdf2" in p.get_text()]
+          kacak = metin.count("**")
+          print(f"sayfa: {len(d)} | kötü glif: {bozuk} | kaçak '**': {kacak}")
+          if bozuk or kacak:
+              sys.exit(1)
+          PY

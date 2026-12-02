@@ -1,0 +1,53 @@
+{
+  "url": "http://127.0.0.1:8765/Tez428_v9.8.pdf",
+  "rc": 1,
+  "gecti": 5,
+  "toplam": 9,
+  "sonuclar": [
+    {
+      "ok": false,
+      "name": "HTTP 200",
+      "detail": "page.goto: Download is starting\nCall log:\n  - navigating to \"http://127.0.0.1:8765/Tez428_v9.8.pdf\", waiting until \"networkidle\"\n"
+    },
+    {
+      "ok": true,
+      "name": "sayfa yuklendi",
+      "detail": "complete"
+    },
+    {
+      "ok": false,
+      "name": "baslik var",
+      "detail": "title bos"
+    },
+    {
+      "ok": false,
+      "name": "icerik var",
+      "detail": "cok az icerik: 0"
+    },
+    {
+      "ok": true,
+      "name": "JS hatasi yok",
+      "detail": "0"
+    },
+    {
+      "ok": true,
+      "name": "konsol hatasi yok",
+      "detail": "0"
+    },
+    {
+      "ok": false,
+      "name": "basarisiz istek yok",
+      "detail": "http://127.0.0.1:8765/Tez428_v9.8.pdf :: net::ERR_ABORTED"
+    },
+    {
+      "ok": true,
+      "name": "yatay tasma yok",
+      "detail": "0px"
+    },
+    {
+      "ok": true,
+      "name": "ekran goruntusu",
+      "detail": "shots/tez_pdf.png"
+    }
+  ]
+}
