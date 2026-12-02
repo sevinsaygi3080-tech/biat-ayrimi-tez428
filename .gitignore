@@ -5,9 +5,9 @@ scratch_pdf/
 
 # --- Eski sürümler: yalnız en güncel teslim tutulur ---
 teslim/Tez426_*
-teslim/Tez428_v9.[0-8]*
-teslim/Tez428_v9.9*
-teslim/Tez428_v9.10*
+# eski surumler: yalniz en guncel teslim tutulur
+teslim/Tez428_v9.*
+!teslim/Tez428_v9.11.*
 
 # --- Geçici ---
 __pycache__/
