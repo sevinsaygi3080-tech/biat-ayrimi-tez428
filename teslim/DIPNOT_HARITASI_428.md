@@ -1,9 +1,13 @@
 # Tez 428 — Dipnotların "İddia → Sayfa" Haritası
 
-Kaynak: `uploads/Biat Ayrımı İşlenmiş Tez 428.md` — **338 dipnot, 746.871 B**. Güncelleme: 10 Ekim 2026 (Tur 33).
+Kaynak: `uploads/Biat Ayrımı İşlenmiş Tez 428.md` — **339 dipnot, 758.183 B**. Güncelleme: 10 Ekim 2026 (Tur 35).
 
 > **Tur 25 — V, 340–400 aralığında ATIF ALMAMIŞ SAYFA KALMADI.** Tur 24'te 381–385, Tur 25'te 340–346, 360, 396–397, 400 okundu ve teze işlendi. Yeni bölümler: **§1.6e** (V, 340–342), **§1.6f** (V, 341, 344–346), **§1.8h** (V, 384/397/400 + §1.8b düzeltmesi), **§3.2b** (V, 360). Yeni dipnotlar: **[^330]–[^334]**. Bu sayfaların tamamı **basılı yapraktan okundu** (leaf0339–0345, 0359, 0395–0396, 0399), dolayısıyla "basılı okunmuş sayfa" sayısı **32 → 42** olmalıdır. Ayrıca §2.1.2'ye taşınan **[^323]–[^325]** (VI. cilt + Menâkıb) bu haritanın Taberî c. V tablolarına girmez.
 
+> **Tur 35 — basılı tanık bulundu.** Taberî V, 398'in basılı karşılığı **De Goeje (Leiden 1879), c. VII, ss. 293–294**'te görüntüden doğrulandı. `[^144]` genişletildi, §1.8h Sınır (iv) yeniden yazıldı, **K48'in bir hükmü geri alındı** (isnad parantezsiz). Dipnot sayısı değişmedi (339).
+>
+> **Tur 34b — Drive kaynak taraması.** **[^339]** — Schönléber, *Al-ʿUṣūr al-Wusṭā* 28 (2020) 421–429: İbn A'sem neşir zinciri (H 1968–75 → Zarzûr 1986 → Şîrî 1991 → Zekkâr 1992 → Aṭṭâr 2017) + 7 Arapça nüsha. Bu dipnot **Taberî c. V sayfasına gitmez**. Tezde ayrıca §1.5(e) **neşir kimliği** paragrafı, §1.5 **(g)** yeni alt bölümü (V, 45) ve §1.8h'ye **V, 398 satırı + Sınır (iv)/(v)** eklendi. Toplam dipnot 338 → **339**; Taberî c. V'de yeni atıf alan sayfa **398** (zaten atıflıydı, içeriği genişletildi).
+>
 > **Tur 33.** **[^337]** — V, 42–43 hasta ziyareti (hasta adı ihtilafı + `الإيمان قيد الفتك` hadis kaynağı). **[^338]** — V, 53–55 emân sahnesi (teklif, ret, yakalanma birebir). Önceki turun "V, 53'te yok" hükmü geri alındı.
 >
 > **Tur 31–32.** **[^335]** — §1.5a'ya 467'nin İbn A'sem aktarımı (5 atıf). **[^336]** — §1.5a(f) birincil metin doğrulaması (4 atıf: lib.eshia.ir/40046/5/41 ve /56 neşir notları). Bu iki dipnot **Taberî c. V sayfasına gitmez**; bu yüzden sayfa tabloları değişmedi, yalnız toplam 334 → **336**.
@@ -132,3 +136,12 @@ Bu grup başka eserlere (Mukarram, Belâzürî, İbn Sa'd, Necmî, Köksal, Yük
 | 4 | **V, 359** | 4 | |
 | 5 | **V, 377** | 4 | |
 | 6 | geri kalan 29 sayfa | | |
+
+
+---
+
+## v9.15 güncellemesi (Tur 38 · K51)
+
+- Dipnot: **345** · metin: **774,609 B** · PDF: 153 s.
+- Yeni: §2.1.4 (Şûra ile Biat) + `[^340]`–`[^345]`.
+- Düzeltme: K50 D notundaki "sekiz yerde" → "dokuz metin yeri"; içindekilerde eksik 2.1.2–2.1.4 satırları tamamlandı.

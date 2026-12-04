@@ -7,7 +7,7 @@ scratch_pdf/
 teslim/Tez426_*
 # eski surumler: yalniz en guncel teslim tutulur
 teslim/Tez428_v9.*
-!teslim/Tez428_v9.11.*
+!teslim/Tez428_v9.15.*
 
 # --- Geçici ---
 __pycache__/
@@ -20,3 +20,13 @@ node_modules/
 .cache/
 .local/
 *.egg-info/
+
+# --- Uretim cikislari (build_pdf.py / build_docx.py gecici ciktilari) ---
+/pdf
+/docx
+
+# --- Makine durumu ---
+.sudo_as_admin_successful
+
+# --- Google Drive'dan indirilen buyuk arsiv PDF'leri (yeniden indirilebilir) ---
+google_drive/*.pdf

@@ -13,19 +13,19 @@ tez metninin kaynak denetimi, düzeltme kayıtları ve teslim üretimi.
 
 | | |
 |---|---|
-| **Sürüm** | v9.11 |
-| **Ana metin** | `teslim/Biat Ayrımı İşlenmiş Tez 428.md` — 746.871 B |
-| **Dipnot** | **338** (sıralı; yetim yok, tanımsız yok) |
-| **PDF** | `teslim/Tez428_v9.11.pdf` — 149 sayfa |
-| **DOCX** | `teslim/Tez428_v9.11.docx` — 340.620 B |
-| **Düzeltme kaydı** | **K1–K45** — `Tez428_duzeltme_kayitlari.md` |
+| **Sürüm** | v9.15 |
+| **Ana metin** | `teslim/Biat Ayrımı İşlenmiş Tez 428.md` — 774.803 B |
+| **Dipnot** | **345** (sıralı; yetim yok, tanımsız yok) |
+| **PDF** | `teslim/Tez428_v9.15.pdf` — 153 sayfa, 719.482 B |
+| **DOCX** | `teslim/Tez428_v9.15.docx` — 358.713 B |
+| **Düzeltme kaydı** | **K1–K51** — `Tez428_duzeltme_kayitlari.md` |
 | **Son doğrulama** | 2 Aralık 2026, `lib.eshia.ir` elektronik metni (İbn A'sem, *el-Fütûh* C. V) |
 
 **Bütünlük:**
 
 ```
-sha256  83d80b8e…  Tez428_v9.11.pdf
-sha256  1bdff3bd…  Tez428_v9.11.docx
+sha256  95e0848f…  Tez428_v9.15.pdf
+sha256  bcf9af39…  Tez428_v9.15.docx
 ```
 
 ---
@@ -51,8 +51,8 @@ Bu depodaki her değişiklik şu dört kurala tabidir:
 .
 ├── teslim/                        ← teslim edilen sürüm (md + PDF + DOCX)
 │   ├── Biat Ayrımı İşlenmiş Tez 428.md
-│   ├── Tez428_v9.11.pdf
-│   ├── Tez428_v9.11.docx
+│   ├── Tez428_v9.15.pdf
+│   ├── Tez428_v9.15.docx
 │   ├── Tez428_duzeltme_kayitlari.md     ← K1–K45
 │   └── DIPNOT_HARITASI_428.md           ← dipnot → sayfa haritası
 │
@@ -77,8 +77,8 @@ PDF ve DOCX, markdown'dan **yeniden üretilir** — elle düzenlenmez.
 ```bash
 pip install reportlab arabic_reshaper python-bidi python-docx pypdf fonttools pymupdf
 
-python3 build_pdf.py  "teslim/Biat Ayrımı İşlenmiş Tez 428.md" teslim/Tez428_v9.11.pdf
-python3 build_docx.py "teslim/Biat Ayrımı İşlenmiş Tez 428.md" teslim/Tez428_v9.11.docx
+python3 build_pdf.py  "teslim/Biat Ayrımı İşlenmiş Tez 428.md" teslim/Tez428_v9.15.pdf
+python3 build_docx.py "teslim/Biat Ayrımı İşlenmiş Tez 428.md" teslim/Tez428_v9.15.docx
 ```
 
 ### Arapça dizgi hakkında (bu deponun en kırılgan yeri)

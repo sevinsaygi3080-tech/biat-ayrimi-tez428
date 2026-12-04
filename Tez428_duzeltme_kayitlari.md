@@ -1631,3 +1631,357 @@ V, 53–55 birlikte okunduğunda üç şey görünür:
 - **Basılı neşir (Şîrî 1991 Beyrut) görüntüsü** hâlâ incelenmedi. Elektronik metin ile basılı nüsha arasındaki fark ölçülmedi. Bu, tezin kendi standardına göre **en büyük eksik** olmayı sürdürüyor.
 - Taberî V, 398–399 okunmadı.
 - V, 45–52 ve 56–57'nin tamamı (sorgu sonrası) okunmadı.
+
+---
+
+# K46 — İbn A'sem neşir zinciri belgelendi ve elektronik kaydın neşri tespit edildi
+
+**Tur 34b · Drive kaynak taraması · 10 Ekim 2026**
+
+## A. Bulunan kaynak
+
+Drive'da `Ibn_Atham_al-Kufi_Qita_min_Kitab_al-futuh_li-l-all.pdf` (237.761 B, 9 sayfa) bulundu ve **tam metni** yerelde çıkarıldı. Bu, 428'in §1.5a'da "sınır" olarak saydığı boşluğun kaynağıdır: Mónika Schönléber, **"Ibn Aʿtham al-Kūfī's *Qiṭʿa min Kitāb al-futūḥ*"**, *Al-ʿUṣūr al-Wusṭā* 28 (2020): 421–429 — yani **hakemli bir kitap kritiği**.
+
+## B. Neşir zinciri (Schönléber'den birebir)
+
+| Neşir | Yıl | Cilt | Metod |
+|---|---|---|---|
+| **H** (Haydarâbâd) | 1968–75 | 8 | Esas metin |
+| **Zarzûr** (Dârü'l-Kütübi'l-Ilmiyye) | 1406/1986 | 4 | **H'nin dizgisi**; boşluklar Farsça tercümeden **Arapçaya geri çeviriyle** doldurulmuş; kimi yerlerde **Taberî'den** ekleme; dipnotlarda yalnız `al-aṣl` = MS İstanbul |
+| **Şîrî** (Dârü'l-Aḍvâʾ) | 1411/1991 | 9 (8 metin + 1 fihrist) | **Zarzûr'un metniyle aynı** ("recycled"); ama eklemeleri `ما بين معكوفتين` + dipnotla **sistematik olarak işaretler** |
+| **Zekkâr** (Dârü'l-Fikr) | 1412/1992 | 3 | Şîrâzî litografından **kendi geri çevirisi**; MS Dublin kontrolü **sistematik değil**; bağımsız eserleri (ör. *Waqʿat Ṣiffīn*) ana metne sokar |
+| **Aṭṭâr** (Kerbelâ) | 2017 | — | **MS Ankara Sâib 5418**; H'nin kullanmadığı nüsha |
+
+**Schönléber'in hükmü:** "The editors share neither working principles … no introduction." Boşluk doldurma pratiği metin kritiği bakımından **savunulamaz** ("indefensible") olarak nitelenir.
+
+**Yedi Arapça nüsha:** Gotha · İstanbul Ahmed III 2956/1–2 · Dublin Chester Beatty 3272 · Birmingham Mingana 572 · Patna Khudâ Bakhsh 1042 · Ankara Sâib 5418 · Milano Ambrosiana H 129. H'nin nüshası bunlardan **dördüyle**; MS Ankara = Birmingham fol. 63v–150v + Dublin fol. 150r–254r aralığı.
+
+## C. Elektronik kaydın neşri — bu turda tespit edildi
+
+`lib.eshia.ir/40046` kaydının V. cilt **fihristi** ile Şîrî neşrinin c. V fihristi **sayfa numarası düzeyinde birebir örtüşüyor**:
+
+| Fihrist maddesi | eShia s. | Şîrî neşri s. |
+|---|---|---|
+| 13 — `ذكر مسير عبيد الله بن زياد ونزوله الكوفة` | 38 | 38 |
+| 14 — `ذكر هانئ وعبيد الله بن زياد` | 45 | 45 |
+| 15 — `ذكر مسلم بن عقيل وخروجه` | 49 | 49 |
+
+Zarzûr (4 cilt) ve Zekkâr (3 cilt) bu cilt-sayfa düzenini taşımaz. **Sonuç:** elektronik metin **Şîrî hattındadır**. Bu, 428 §1.5(e)'deki "Şîrî ve Hyderabad baskı sayfaları açıklamasız eşitlenmemiştir" kaydını **kısmen** kapatır; tam kapatmaz, çünkü basılı **görüntü** hâlâ incelenmemiştir.
+
+**Neden tez için önemli:** Schönléber'e göre `ما بين معكوفتين` işaretlemesi **Şîrî'nin kendi yöntemidir**. Dolayısıyla 428'in V, 56 için zaten kullandığı "parantez içi = Farsça tercümeden" hükmü **neşir kaynaklıdır** ve aynı işaretin görüldüğü **her yerde** aynı hüküm geçerlidir (K48).
+
+## D. Teze işlenen
+
+- §1.5(e): "Neşir kimliği — bu turda daraltıldı (K46)" paragrafı eklendi.
+- §1.5(e) sınır listesine **neşir zinciri** maddesi eklendi.
+- Yeni dipnot **`[^339]`** (Schönléber künyesi + zincir + 7 nüsha).
+- §1.5(a)–(e) sonuna **(g)** alt bölümü eklendi (bkz. K47).
+
+## E. Kalan
+
+- **Basılı Şîrî 1991 görüntüsü** incelenmedi — tezin en büyük eksiği olmayı sürdürüyor. Ancak artık **hangi nüshanın** eksik olduğu biliniyor.
+- Drive'da **Şîrî neşri yok** (9 sonuçlu arama: `TAM SAYFA — İbn Asakir (Ali Şîrî neşri)` yalnız *Târîhu Dımaşk*'a ait).
+- **Aṭṭâr 2017 (MS Ankara)** satın alınmadıkça/erişilmedikçe H'nin kullanmadığı nüsha ile karşılaştırma yapılamaz.
+
+---
+
+# K47 — İbn A'sem V, 45: dördüncü biat sayısı + isim varyantı
+
+**Tur 34b · birincil metin (eshia 40046/5/45)**
+
+## A. Yeni veri
+
+> `فإني أخبرك أنه قد بايعك من أهل الكوفة **نيف وعشرون ألفا**` — "Kûfe halkından **yirmi bin küsür** kişi sana biat etti." (İbn A'sem, V, 45)
+
+Mektup, İbn Ziyâd'ın huzurunda **ele geçirilmiş** olarak okunur; taşıyıcısı `عبد الله بن يقطين`.
+
+## B. Tezin §1.8c argümanına etkisi — **güçlendirici**
+
+428 §1.8c, Taberî'deki diziyi **12.000 (V, 348) → 18.000 (V, 375) → sayısız (V, 395)** olarak kurup bunun "artış hikâyesi değil" olduğunu savunuyordu. İbn A'sem'in **22.000+** rakamı diziyi **dört basamağa** çıkarır ve argümanı **güçlendirir**.
+
+**Üç sınır birlikte yazıldı** (tezde de yazılı):
+1. Rakam **Müslim'in mektubunda değil**, ele geçirilmiş mektupta — vesika türü farklı.
+2. V, 45'in neşir notları (`[1]`–`[4]`) **sayıya dokunmuyor** → Taberî'den düzeltme **değil**; V, 41'deki "bin → üç bin" müdahalesinden **ayrılır**.
+3. `نيف وعشرون` yuvarlak ifade — sayım değil **takmin**.
+
+## C. İsim varyantı
+
+| Kaynak | Taşıyıcı | Akıbet |
+|---|---|---|
+| İbn A'sem V, 45 | `عبد الله بن يقطين` | Öldürülür |
+| Taberî V, 398 | `عبد الله بن بقطر` | Zübâle'de öldürülür |
+
+Aynı iskelet (`عبد الله بن ـقـطـر/ن`), aynı işlev. Tez **aynı kişi ilan etmez**; isnad/râvi adlarının yazma geleneğinde kararsız kaldığına dair **ek örnek** olarak kaydeder.
+
+## D. Teze işlenen
+
+- §1.5 sonuna **(g)** alt bölümü eklendi.
+- `[^339]` bu bölümde de kullanıldı.
+
+---
+
+# K48 — Taberî V, 398: sayfa okundu, **parantezli isnad kuyruğu** bulundu
+
+**Tur 34b · birincil metin (eshia 40077/5/398) + görüntü denemesi**
+
+## A. Doğrulanan
+
+428 §1.8a'nın V, 398–399'a atfettiği içerik **birebir doğrulandı**:
+- Ölüm haberleri: `قتل مسلم ابن عقيل وهانئ بن عروة وعبد الله بن بقطر`
+- `وَقَدْ خذلتنا شيعتنا`
+- Ayrılma izni
+- Korku/vaatlere aldanma nedenleri **sözün içinde yok** → K-numarası verilen önceki hük **doğru**, Necmî'nin genişletmesi Hüseyin'in lafzı sayılamaz.
+
+**Karşılaştırma:** Şeyh Müfîd *el-İrşâd* II, 75–76 ile 428'in yaptığı karşılaştırma da tutarlı.
+
+## B. Yeni ve kritik bulgu — köşeli parantez isnad kuyruğunu kapsıyor
+
+V, 398'in **açılışı** şöyledir (parantezler metindeki gibidir):
+
+> `قَالَ أَبُو مخنف: عن أبي جناب الكلبي، عن عدي بن حرملة، **[عن عبد الله بن سليم والمذري بن المشمعل الأسديين، قالا: فنظر إلينا الْحُسَيْن فَقَالَ: لا خير فِي العيش بعد هَؤُلاءِ،]** قَالا: فعلمنا أنه قَدْ عزم لَهُ رأيه عَلَى المسير…`
+
+Ve gece yürüyüşü:
+
+> `**[قَالَ الأسديان: ثُمَّ انتظر حَتَّى إذا كَانَ السحر قَالَ لفتيانه وغلمانه: أكثروا من الماء فاستقوا وأكثروا، ثُمَّ ارتحلوا وساروا حَتَّى انتهوا إِلَى زبالة]**`
+
+**İki sonuç birlikte:**
+
+**(a) §1.8h'nin "dört eşik" sayısı bu sahneyle güçlenmez.** `İbn Süleym + Müderrî` çiftinin Zübâle'deki varlığı **ana metinden değil, tamamlanmış katmandan** gelir. Schönléber'e göre (K46) bu işaret Şîrî'nin Farsça tercümeden yaptığı eklemeyi gösterir.
+
+**(b) Ama parantez DIŞI metin tanıklığı sürdürüyor.** `فعلمنا أنه قد عزم له رأيه على المسير` → birinci çoğul şahıs (`-نا`). Yani anlatıcı-yiğeni tanıklığı parantez dışında sürdürüyor; parantez içinde ise tanıklar **yeniden tanıtılıyor**. Bu, tamamlamanın **isnad kuyruğunu da kapsayacak biçimde geriye doğru** genişletildiğini gösterir — yani tamamlayıcı, "kim bunlar?" sorusunu cevaplamak için isnadı da yazmış olabilir.
+
+**Yöntem sonucu:** Bu sayfa için "isnad şu râvilere dayanır" hükmü **neşir notu okunmadan verilemez**. Tezde bu, §1.8h Sınır (iv) olarak yazıldı.
+
+## C. Belge durumu — **görüntü temin edilemedi**
+
+- `leaf0397.jpg` (= V, 398) `taberi_V_yeni/` dizininde **yok**; 0395, 0396, 0399 var.
+- Archive.org `waq17280` metadata isteği boş döndü; `ia*.us.archive.org` BookReader yolları **404**; `.jp2` doğrudan indirme **503/404** (dönen gövde HTML 404 sayfası).
+- **Sonuç:** V, 398 **görüntüden doğrulanmış sayılmaz**; 397 ve 400'ün aksine yalnız elektronik metne dayanır. Bu, `[^144]` dipnotuna açıkça yazıldı.
+
+## D. Teze işlenen
+
+- §1.8h tablosuna **V, 398 satırı** eklendi (parantez uyarısıyla).
+- §1.8h **Sınır (iv)** ve **(v)** eklendi.
+- `[^144]` dipnotu: belge durumu + parantez bulgusu.
+
+## E. Kalan
+
+- V, 398–399'un **basılı görüntüsü** hâlâ gerekli. Arşiv erişimi bu turda kapalıydı; farklı bir yoldan (kütüphane PDF'i, Nebu/BookReader alternatifi) yeniden denenmeli.
+- V, 399 okunmadı.
+
+---
+
+## Tur 34b özeti
+
+| Kalem | Önce | Sonra |
+|---|---|---|
+| Dosya boyutu | 746.871 B | **753.113 B** |
+| Dipnot | 338 | **339** |
+| §1.5a alt bölüm | (a)–(f) | (a)–**(g)** |
+| §1.8h tablo satırı | 3 sahne | **4 sahne** + parantez uyarısı |
+| K kaydı | K45 | **K48** |
+
+**Drive'dan gelen 4 yeni kanıt:** Schönléber kritiği (neşir zinciri), V, 398 tam metni, V, 45 tam metni, V, 41 para notu doğrulaması.
+
+---
+
+# K49 — **BASILI TANIK BULUNDU:** Taberî V, 398 = De Goeje (Leiden 1879) c. VII, ss. 293–294
+
+**Tur 35 · kullanıcının sağladığı Wikisource taraması**
+
+## A. Kaynak kimliği — ve kritik uyarı
+
+Kullanıcının verdiği `تاريخ الطبري05.pdf` (Wikisource, ar.wikisource.org, dosya **"تاريخ الطبري، ط بريل 1879"**) indirildi: 678 sayfa, 33 MB, taranmış.
+
+**Bu cilt aradığımız metni İÇERMİYOR.** Wikisource dosya künyesi ciltleri şöyle tanımlar:
+
+| Cilt | Kapsam |
+|---|---|
+| ج5 | yıl 17 → 36 (سقط; Ali'nin hilâfeti) |
+| ج6 | yıl 33 → 40 |
+| **ج7** | **yıl 40 → 65** ← Kerbelâ burada |
+| ج8 | yıl 65 → 96 |
+
+Yani **c.5 = Hz. Ali dönemi**. Zübâle (yıl 60) c.7'dedir. `brill_tabari07.pdf` (`1/1e` yolu, 608 s., 29 MB) indirildi ve metin orada bulundu.
+
+> **Düzeltme (tez için):** Tezin "Taberî [B], C. V" numaralandırması **De Goeje cildine değil, eShia/Taberî neşir geleneğine** aittir. De Goeje'de aynı pasaj **c. VII, s. 293–294**'tedir. Bu eşleme tezde **açıkça** yazılmalıdır; yoksa "V, 398 = Brill s. 398" gibi yanlış bir denklik kurulur.
+
+## B. Yöntem (tekrar üretilebilir)
+
+Brill taramasında metin katmanı yok, sayfa numaraları düzensiz ve OCR Arapça'da zayıf. İzlenecek yol:
+
+1. Tüm cilt 200–210 dpi'de gri tonlamaya çevrilip **tesseract `-l ara --psm 6`** ile OCR edilir (`sudo apt-get install tesseract-ocr tesseract-ocr-ara` — sandbox'ta root var).
+2. `فظيع` / `بقطر` / `ذمام` gibi **seyrek** kelimelerle sayfa bulunur (yaygın kelimeler `الحسين` OCR'da güvenilmez).
+3. Bulunan sayfa 330–600 dpi'de **görüntüden** okunur ve satır satır yazıya geçirilir.
+
+## C. Metin — görüntüden birebir
+
+**De Goeje, c. VII, ss. 293–294 (yıl 60):**
+
+> `قال أبو مخنف عن أبي جَناب الكلبي عن عَدِيّ بن حَرْملة عن عبد الله بن سليم والمَذْري بن المُشْمَعِل الأسديّين قالا: فنظر إلينا الحسين فقال: لا خير في العيش بعد هؤلاء قالا: فعلمنا أنه قد عزم له رأيه على المسير… ثم ارتحلوا وساروا حتى انتهوا إلى زَبَالَة`
+>
+> `… فتلقاه خيل الحُصَين بن نُمَير بالقادِسِيَّة فسَرَّح به إلى عبيد الله بن زياد…`
+>
+> `… فأخرج للناس كتابا فقرأ عليهم: بسم الله الرحمن الرحيم أما بعد فإنه قد أتانا خبر فظيع قتل مسلم بن عقيل وهانئ بن عروة وعبد الله بن بَقْطَر وقد خذلتنا شيعتنا فمن أحب منكم الانصراف فلينصرف **ليس عليه منا ذمام**`
+
+## D. Üç sonuç
+
+**(1) Tezin lafzı tenkitli neşirde TARTIŞMASIZ.** De Goeje aparatında (s. 294 altı) bu pasaja **tek bir varyant notu** düşülmemiştir (`a) Co قَال` gibi başka kelimelere aittir). `ليس عليه منا ذمام` → `منّا` okuması **basılı tenkitli metnin kendisidir**.
+
+**(2) `منّا` ↔ `منّي` ayrımı iki ayrı sahnededir ve karıştırılmamalıdır.**
+
+| Sahne | De Goeje | Metin | Konuşan |
+|---|---|---|---|
+| Gece izni (Âşûrâ arifesi) | s. 3223 | `إنّي قد رأيت لكم… فانطلقوا جميعا في حلّ **ليس عليكم منّي ذمام**` | Hüseyin, yakınlarına |
+| Zübâle mektubu | s. 294 | `فمَن أحبَّ منكم الانصراف فلينصرف **ليس عليه منّا ذمام**` | Hüseyin, yazılı mektupla |
+
+Birincisi **kişisel güvence** (`benden size karşı bir yükümlülük yok`), ikincisi **ortak/taraflı güvence** (`bize/bizden kaynaklanan bir yükümlülük yok`). Tez Zübâle için `منّا`'yı, gece izni için `منّي`'yi kullanmalıdır. Ayrıca De Goeje ikinci sahnede `ليس **عليكم**`, Zübâle'de `ليس **عليه**` (tek kişi, ayrılan kişi) verir — bu da iki sahnenin **tek bir formülün iki uygulaması** olduğunu gösterir.
+
+**(3) eShia'nın köşeli parantezi neşir içtihadıdır, nüsha farkı değildir.** De Goeje'de isnad `عن عبد الله بن سليم والمذري بن المشمعل الأسديّين` **parantezsizdir**. Yani:
+
+- **K48'de "güçlenmez" diye yazılan hük GERİ ALINDI.** §1.8h'nin "aynı iki râvi dört eşikte" gözlemi **geçerlidir ve güçlenir**.
+- Buna karşılık eShia metni, isnadın bir kısmını **şartlı/tamamlanmış** göstermektedir; elektronik metin **isnad için** neşir notu okunmadan kullanılamaz.
+
+## E. Yan bulgular — De Goeje ↔ eShia metin farkları (V, 398 karşılığı)
+
+| # | De Goeje (1879) | eShia (Şîrî hattı) | Değerlendirme |
+|---|---|---|---|
+| a | `زَبَالَة` | `زبالة` | Aynı yer, imlâ |
+| b | `عبد الله بن بَقْطَر` | `عبد الله بن بقطر` | Aynı ad |
+| c | `الحُصَين بن **نُمَير**` | `الحصين بن **تميم**` | **eShia'da okuma hatası**; Nümeyr, Kerbelâ ordusunun bilinen komutanı. Tez `نُمير` kullanmalı |
+
+## F. Teze işlenen
+
+- §1.8h **Sınır (iv)** baştan yazıldı: De Goeje tanığı, isnadın parantezsiz olduğu, K48 hükmünün geri alındığı.
+- **[^144]** dipnotu: basılı tanık künyesi + cilt eşlemesi uyarısı + Wikisource bağlantısı.
+
+## G. Kalan
+
+- **eShia neşri ile De Goeje metni arasındaki farkların** sistematik dökümü yapılmadı (yalnız bu pasaj).
+- De Goeje c. VII'nin **tam künye sayfası** (basım yeri/yılı/yayıncı) görüntülenmedi; Wikisource künyesi "ط بريل 1879" diyor.
+- De Goeje'nin **c. VII aparatındaki yazma siglaları** (`C`, `H`, `Cod.`) bu pasaj için okunmadı — yani `منّا`'nın **hangi yazmalara** dayandığı henüz bilinmiyor.
+
+**Tur 35 özeti:** Dipnot 339 (değişmedi); dosya 753.113 → **758.183 B**; **K49** eklendi; K48'in bir hükmü **geri alındı**.
+
+---
+
+# K50 — Tezin `[B]` neşri belirlendi + üçüncü tanık + iki metin varyantı
+
+**Tur 36 · kullanıcının verdiği Wikisource bağlantısı**
+
+## A. `[B]` = Dâru'l-Meârif (Kahire), thk. Muhammed Ebü'l-Fazl İbrâhim
+
+Tez boyunca `[B]` diye anılan ve c. V numaraları verilen neşir **artık kesin**: `ar.wikisource.org/wiki/تاريخ_الطبري/الجزء_الخامس` sayfası bu neşrin kamuya açık transkripsiyonudur.
+
+**Kanıt:**
+1. Transkripsiyon c. V'i **yıl 37 → 64** aralığı olarak verir; Kerbelâ (yıl 60–61) içindedir. De Goeje c. V'i ise **yıl 17–36**'dır (orada Kerbelâ yoktur).
+2. Zübâle pasajı bu sayfada **birebir** aynı lafızla geçer: `فلينصرف ليس عليه منا ذمام`.
+3. Sayfa numarası örtüşmesi: Shamela'nın `book/9783` kaydı da aynı metni **"ج5 — ص324 — سنة ستين"** olarak sayfalar; yani yıl 60, c. V'in ~324. sayfasında başlar — tezin "V, 398" numarasıyla aynı bantta.
+
+> **Karışıklığın kaynağı:** Wikisource'ın **taranmış** PDF serisi (`ملف:تاريخ الطبري05.pdf`) **Brill/De Goeje 1879**'dur ve cilt numaraları **tamamen farklıdır**: ج5 = yıl 17–36, ج7 = yıl 40–65. Aynı sitede iki farklı cilt sistemi yan yana durur. **Aynı sayfa numarası iki neşirde aynı yeri göstermez.**
+
+## B. Üçüncü tanık — isnad parantezsiz
+
+Dâru'l-Meârif transkripsiyonu da pasajı **köşeli parantez olmadan** verir:
+
+> `قال أبو مخنف: عن أبي جناب الكلبي، عن عدي بن حرملة، عن عبد الله بن سليم والمذري بن المشعل الأسديين قالا: فنظر إلينا الحسين فقال: لا خير في العيش بعد هؤلاء…`
+
+Yani **eShia'nın köşeli parantezi iki bağımsız basılı neşirde karşılıksızdır** (K49 + K50). K48'de "güçlenmez" denilen hük kesin olarak geri alınmıştır.
+
+## C. İki yeni metin varyantı
+
+| # | De Goeje (1879) | Dâru'l-Meârif transkripsiyonu | eShia | Tez ne yapmalı |
+|---|---|---|---|---|
+| a | `المَذْري` | `المذري` | `المذري` | **`المذري`** yaz; tezin `المُدَرِّي` (Dârî) yazımı **hiçbir basılı tanıkta yok** |
+| b | `الحصين بن نُمير` | `الحصين بن تميم` | `الحصين بن تميم` | **`نُمير`** yaz — Nümeyr Kerbelâ ordusunun bilinen komutanı |
+
+**Not (b) için düzeltme:** K49'da `تميم` okuması "eShia'ya özgü hata" diye yazılmıştı. **Yanlış:** bu, **Dâru'l-Meârif neşrinin kendi okumasıdır**; eShia onu devralmıştır. Hata eShia'ya değil, neşre aittir.
+
+## D. Yazım kararı
+
+Tezde `المُدَرِّي` **10 yerde** geçiyordu (9 metin + 1 değiştirme notunun kendisi). Basılı tanıklar `المذري` verdiği için **9 metin yeri düzeltildi**; notun kendisindeki 2 geçiş bilinçli bırakıldı.
+
+**Gerekçe:** üç bağımsız tanık (`De Goeje` 1879, `Dâru'l-Meârif`, `eShia`) **üçü de** `المذري` veriyor. `المُدَرِّي` okumasını destekleyen **tek bir tanık yok**. Fark nokta düzeyindedir (`د/ذ`) ve râvi kimliğini değiştirmez, ama tez basılı neşirlere uymak zorundadır.
+
+**Uygulandı (Tur 36).**
+
+## E. Teze işlenen
+
+- §1.8h Sınır (iv): üçüncü tanık, iki varyant, `نُمير` tercihi, `تميم`'in neşre ait olduğu düzeltmesi.
+- `[^309]`: `[B]` = Dâru'l-Meârif neşri kimliği + cilt sistemi uyarısı.
+
+## F. Kalan
+
+1. **`المُدَرِّي` → `المذري`** düzeltmesi (9 yer).
+2. Dâru'l-Meârif'in **basılı sayfası** görüntüden doğrulanmadı — elimizde yalnız transkripsiyon + Shamela sayfa etiketi var.
+3. `نُمير` ↔ `تميم` farkının **hangi yazmaya** dayandığı Dâru'l-Meârif aparatından okunmadı.
+
+---
+
+# K51 — Şûra malzemesi teze girdi: Ali'nin biatının kendi şartı (Taberî IV, 229 · 427–428 · 433 · III, 225–226)
+
+**Tarih:** Tur 38 · **Durum:** teze işlendi (`§2.1.4`, `[^340]`–`[^345]`), dipnot denetimi TEMİZ (345/345).
+**Sürüm:** v9.15.
+
+## A. Sorun
+
+Tur 38'de on cildin tamamı (Wikisource) indirildi ve tezde `الشورى` = 0, `سقيفة` = 0, `أبو بكر` = 0 olduğu görüldü. Yani tez, **biat kavramının en açık tartışıldığı iki sahneyi** (Sekîfe ve Ali'nin biatı) hiç kullanmıyordu. Bu, tezin "somut ilişki ↔ sonradan yüklenen kurumsal anlam" ayrımı için bir boşluktu: ayrım yalnız H. 60 Kûfe malzemesiyle kurulmuş, H. 35'in kendi sözlüğü hesaba katılmamıştı.
+
+## B. Bulgu 1 — Şûra ile biat ayrı işlemler
+
+Dâru'l-Meârif IV, 229'da `قصة الشورى` başlar. Metin **seçme** ile **destek** fiilini ayrı ayrı adlandırır:
+
+- `فليختاروا منهم رجلًا` — "içlerinden bir adam seçsinler" (usul).
+- `فإذا ولَّوا واليًا فأحسنوا مؤازرته وأعينوه` — "birini veli tayin ettiklerinde onu destekleyin ve yardım edin" (uygulama).
+
+Yani kaynak, "biat" başlığı altında tek bir sözleşme kurmaz; iki fiili ayrı tutar. Tezin Kûfe malzemesi için sözlü olarak kurduğu ayrım, burada **kaynağın kendi sözlüğünde** görünür.
+
+## C. Bulgu 2 — Biatın şartı biatı alanın ağzından: `خفيًّا`
+
+`محمد الحنفية ← سالم بن أبي الجعد` zinciri (IV, 427):
+
+> `ففي المسجد، فإنّ بيعتي لا تكون خفيًّا، ولا تكون إلّا عن رضا المسلمين`
+
+— "Biatim gizli olmaz; yalnızca Müslümanların rızasıyla olur." Bu, sonradan yüklenen bir kurumsal koşul değil, **biatı alan tarafın kendi şartıdır**. Aynı zincirde İbn Abbâs'ın tepkisi (`فلقد كرهت أن يأتي المسجد مخافة أن يشغب عليه`) aleniyeti bir **risk hesabı** olarak gösterir.
+
+### Varyant: `خفيًّا` ↔ `حفيًّا`
+
+| Tanık | Okuma | Değerlendirme |
+| --- | --- | --- |
+| Dâru'l-Meârif, IV, 427 (Şamile `data-page-num="427"`) | `خفيًّا` | **esas alındı** |
+| Bağımsız elektronik külliyat (Dâru'l-Meârif sayfa numaralarıyla) | `خفيًّا` | destek |
+| `دار المعارف بمصر` künyesiyle aktaran üçüncü kaynak | `خفيًّا` | destek |
+| **Wikisource** `الجزء الرابع` | `حفيًّا` | **tashih; alınmadı** |
+
+**Anlam sınaması:** `خفي` = gizli olmak → cümle tutarlı. `حفي` = aşırı özen/ısrarlı sorma → cümlede karşılığı yok. Yalnız ilk harf ayrışır (`خ/ح` = bir nokta), yani tipik bir tashif konumu. **Sınır:** karar yazma tanığa değil, basılı neşir + iki bağımsız aktarımın örtüşmesine dayanır.
+
+## D. Bulgu 3 — Biat pazarlığa açık bir işlem (IV, 428)
+
+`أبو بشير العابدي` zinciri: `ألا وإنّه ليس لي أن آخذ منه درهمًا دونكم، رضيتم؟ قالوا: نعم، قال: اللهمّ اشهد عليهم، ثمّ بايعهم على ذلك`. Yani biat, **önceden ilan edilmiş bir kayıt + karşı tarafın açık onayı + şahit** üzerine kurulur. "Hilâfet akdi" gibi sabit bir kalıp değil, tarafların sınırladığı bir ilişki.
+
+Ayrıca Şa'bî zinciri (IV, 433) biat talebinin **reddedildiğini** ve gerekçenin şûra olduğunu gösterir: `لا تعجلوا فإنّ عمر كان رجلًا مباركًا، وقد أوصى بها شورى، فأمهلوا يجتمع الناس ويتشاورون`.
+
+## E. Bulgu 4 — Sekîfe'de gerekçe rıza değil, fesad korkusu (III, 225–226)
+
+Ömer hutbesi: `فلا يغرّنّ امرأ أن يقول: إنّ بيعة أبي بكر كانت فلتة، فقد كانت كذلك، غير أنّ الله وقى شرّها`; gerekçe: `خشينا إن فارقنا القوم ولم تكن بيعة أن يحدثوا بعدنا بيعة، فإمّا أن نبايعهم على ما نرضى، أو نخالفهم فيكون فساد`. Muhalefet: `لا نبايع إلا عليًّا`.
+
+**Sonuç:** biatın meşruiyet iddiası ile biatın kurucu gerekçesi aynı şey değildir. Bu, tezin ana ayrımının H. 11'deki karşılığıdır.
+
+## F. Sayfa numarası yöntemi (yeni ve kalıcı)
+
+Şamile (Dâru'l-Meârif) sayfa numarası, `data-page-num` özniteliğinden okunur; **ID ile sayfa arasında cilt bazlı sabit fark** vardır: c. III → ID = 1254 + s.; c. IV → 1891 + s.; c. V → 2460 + s. (c. IV için iki noktada sapma: s. 407–410 ve s. 427–435 aralıklarında +1 ilâ +2). Bu yöntem, sayfa numarasını **uydurmadan** alıntılamayı sağlar ve `ترقيم الكتاب موافق للمطبوع` kaydıyla desteklenir.
+
+**Bulunan başlık sayfaları:** `قصة الشورى` = IV, 229 · `خلافة أمير المؤمنين علي` + `ذكر الخبر عن بيعة من بايعه` = IV, 427 · `حديث السقيفة` = III, 206.
+
+## G. Teze işlenen
+
+- Yeni alt bölüm **§2.1.4** (yaklaşık 4.100 B): dört bulgu + sınır paragrafı + K50 cilt-sistemi uyarısı.
+- Yeni dipnotlar **`[^340]`–`[^345]`** (6 adet): her biri neşir künyesi + Şamile sayfa ID'si + zincir + Arapça lafız + sınır notu taşır.
+- **İçindekiler** güncellendi: `2.1.2`, `2.1.3`, `2.1.4` satırları eklendi (2.1.2–2.1.3 zaten metinde vardı, içindekilerde eksikti — bu turda kapatıldı).
+- **K50 D notu düzeltildi:** tez gövdesindeki "sekiz yerde tamamı" → **"dokuz metin yerinde tamamı (bir de değiştirme notunun kendisinde olmak üzere toplam on geçiş)"**. Kayıt dosyası zaten doğruyu (9) yazıyordu; hata yalnız tez gövdesindeydi.
+
+## H. Kalan
+
+1. **De Goeje şûra sayfası bulunamadı.** c. V (yıl 17–36) ve c. VI taramalarında şûra sahnesi bu turda tespit edilemedi; c. V'de yıl 18→21 (s. 5→31), c. VI'da yıl 35 = s. 305. Yani De Goeje numaralandırmasıyla şûra **başka bir cilt sınırında** olmalı. Şûra için De Goeje sayfa numarası **verilmedi**; bu, tezde açıkça yazıldı.
+2. **Basılı sayfa görüntüsü** doğrulaması yapılmadı — elimizde Şamile sayfa etiketi + transkripsiyon var, PDF görüntüsü yok. `[^340]`–`[^345]` bunu "doğrudan okundu (elektronik)" diye sınırlıyor.
+3. `حفيًّا` okumasının hangi yazmaya dayandığı (Wikisource'ın kaynak sayfası) tespit edilmedi.
