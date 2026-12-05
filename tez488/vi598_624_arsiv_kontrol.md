@@ -1,0 +1,160 @@
+# Taberî VI 598–624: arşiv taraması ile özet paragraf kontrolü
+
+Kaynak: archive.org `6_20191118` (Arapça Târîhu'r-rusul ve'l-mülûk, 6. cilt, OCR'li tarama).
+Sayfa eşlemesi: basılı sayfa = jp2 indeksi + 1 (ör. `_0597.jp2` = s. 598).
+Görüntüler: `scratch_archive_vi/p0598.jpg` … `p0624.jpg` (27 dosya).
+
+Yapı:
+- 598–622: metin. Cilt sonu 622'de ("تم الجزء السادس من تاريخ الطبري").
+- 623–624: fihrist (indeks). Kanıt olarak kullanılmaz.
+- Yıl başlıkları: 598–618 "سنة ۱۰۲"; 619'da "ثم دخلت سنة ثلاث ومائة" (103 H.); 620–622 "سنة ۱۰۳".
+
+Kapsam: Bu kontrol özet paragrafları (P1–P14) olay düzeyinde karşılaştırır.
+55 aday dipnotun her biri için satır düzeyinde doğrulama yapılmadı.
+
+## Özet paragraf kontrolü (görüntüye dayalı)
+
+| Paragraf | Sayfa | Sonuç | Not |
+|---|---|---|---|
+| P1 | 598–600 | Uyumlu | 600: Muâviye b. Yezîd esirleri öldürür, Rebî' b. Ziyâd istisna. Bahreyn uyarısı 600'de ("ابن القرار العبدي"). Türkçe "Herm b. el-Karrâr" kimlik eşlemesi ayrıca doğrulanmalı. |
+| P2 | 601–603 | Uyumlu | 602: Cerrâh b. Abdullah yüz bin karşılığı, dokuz genç istisna, Yezîd b. Abdülmelik'e gönderme. Mervân b. Mühelleb'in kadınları öldürme önerisi ve Müfaddal'ın itirazı 602'de. |
+| P3 | 604–606 | Uyumlu | 604: Mesleme'ye Irak–Horasan yetkisi. 605: Abdurrahman b. Selm'in baskın tasarısı, Ömer b. Yezîd'in ertelemesi, Abd al-Melik b. Bişr'e haber. 605–606: Saîd b. Abdülazîz "Hudeyne"; Cehm b. Zahr'a yüz kırbaç (606 "مائتي سوط" okunuşu netleşmeli). |
+| P4 | 607–608 | Uyumlu | 607: danışma, Abdurrahman b. Abdullah'ın itirazı, Kur'an'dan "خذ العفو" ayeti. 608: Kasrü'l-Bâhilî, Türk hakanı, dihkanın Bâhileli kadın meselesi, yüz hane, kırk bin, on yedi rehin. |
+| P5 | 608–609 | Uyumlu | 608: dört bin kişi, "cennet/ateş" çağrısı, 1300 + 1000 + 1000 ayrılma, 700 kalma. 609: Abdülmelik b. Disâr ("دثار") ve kadınları öldürme tasarısı, su. |
+| P6 | 610–611 | Kısmen | 610: gece saldırısı, Müseyyeb'in bineği, münadi emri, 40 dirhem, Hilâl el-Harîrî. Kûy Hakan'ın Semerkant'a gönderme detayı 610–611'de görülmedi. Kontrol gerekli. |
+| P7 | 612 | Uyumlu | "Soğd müminlerin emirinin bahçesidir"; Abdurrahman b. Subh'un vadi pususu. |
+| P8 | 613–614 | Uyumlu (genel) | 613: Şu'be'nin ölümü, cariye. 614: "bahçe" sözünün tekrarı, esir zürriyetinin geri verilmesi, şiir. |
+| P9 | 614–615 | Uyumlu | 614: Hayyân'ın ölümü. 615: Mesleme'nin azli (Irak ve Horasan). |
+| P10 | 616–618 | Uyumlu (genel) | 616: Ferezdak şiiri, İbn Hübeyre'nin davet görevlileri konusu. 617: Yezîd b. Ebî Müslim'in öldürülmesi. 618: yıl sonu görevliler listesi. |
+| P11 | 617 | Uyumlu (genel) | İfrîkıye tasviri 617'de. |
+| P12 | 619 | Uyumlu | 619: 103 H. başlangıcı; Saîd Hudeyne'nin Horasan'dan azli. |
+| P13 | 620–621 | Uyumlu (genel) | 620: Hârisî'nin göreve gelişi, seferberlik dili. 621: Soğd halkının Fergana'ya göçü. |
+| P14 | 621–622 | Uyumlu (genel) | 622: Kârzenc'in üç öneri/ şartı (kesme, öldürme, taviz); fihrist 623–624 kanıt sınırı. |
+
+## Açık noktalar
+1. P6: Kûy Hakan / Semerkant detayının 610–611 içinde yeri bulunmadı. Metin aranmalı (olası bir devam sayfası yok; 611 şiirlerle başlıyor).
+2. P1: Bahreyn valisi adının Türkçe biçimi (Herm b. el-Karrâr) ile Arapça "İbnü'l-Karrâr el-Abdî" eşleşmesi ayrıca doğrulanmalı.
+3. P5: "Abdülmelik b. Disâr" transliterasyonu ("دثار") ve "Dinâr" okunuşu karşılaştırılmalı.
+4. P3: "Cehm b. Zahr" cezasının sayısı (606) netleştirilmeli.
+5. 55 aday dipnotun her biri için satır düzeyinde doğrulama yapılmadı.
+6. OCR bozuk; kontrol görüntülerle yapıldı, metinsel arama yapılmadı.
+
+## Doc 488
+Bu dosyada bir değişiklik yapılmadı. Doc 488 ve 487 originalleri değişmedi.
+
+## Dipnot düzeyi kontrol (Doc 488 v18, [286]–[340])
+
+Dipnot metinleri: `scratch_build/fn272_340_v18.json`.
+Yöntem: her dipnotun ana iddiası, ilgili basılı sayfa görüntüsüyle karşılaştırıldı (olay düzeyi). Lafız düzeyinde OCR/metin araması yapılmadı.
+
+Uyumlu (olay düzeyinde görüldü): 289, 290, 291, 293, 294, 295, 297, 298, 299, 300, 302, 303, 306, 307, 308, 311, 312, 313, 314, 315, 317, 319, 320, 322, 323, 326, 327, 329, 330, 331, 332, 334, 335, 336, 337, 338, 339.
+
+Kontrol gerekli / görüntüde bulunamadı:
+- [304] (610, m.3): "Kûy Hakan’ın yiyecek verip Semerkant’a gitmelerini söylemesi" — 610–611 görüntülerinde bulunamadı. P6 ile aynı sorun.
+- [309] (611–612, m.5): "Muâviye b. Haccâc’ın kurtarmadaki yaralanması" — görüntüde net okunamadı.
+
+Kaynak notu güncellemesi önerisi:
+- Dipnot kaynak notlarında ([292], [296], [301], [305], [310], [316], [318], [321], [325], [328], [333], [340]) "Tarama edisyonu ve [B]/[E-VI] sayfa/lafız eşleşmesi doğrulanmamıştır" ifadesi var.
+- Arşiv taramasında 598–622 basılı sayfa numaraları doğrulandı (basılı = jp2 + 1). Bu, "sayfa eşleşmesi" kısmını kapatır. Lafız eşleşmesi ve [B]/[E-VI] kodunun anlamı hâlâ açık.
+
+## Dipnot düzeyi kontrol — ikinci tur (YENİDEN YAZILDI: p0609–p0612 görüntüleri bu turda açıldı)
+
+Önceki "ikinci tur" metni, p0609–p0611'in açıldığını iddia ediyordu; bu doğru değildi. Aşağıdaki sonuçlar, p0609, p0610, p0611 ve p0612 görüntülerinin bu turda açılmasına dayanır. p0608 önceki turda açılmıştı.
+
+- [297] (608–609, m.4): UYUMLU. 609'da "فلم يفارقه أحد وبايعوه على الموت" görüldü.
+- [298] (609, m.6): UYUMLU. Abdülmelik b. Dîsâr ("عبد الملك ابن دثار") "نسائنا وتقديمهم للموت أمامنا" diyor; "قد أجمعنا على تسليم" ifadesi var. Gerçekleşmiş öldürme yok.
+- [299] (608–609, m.7): UYUMLU (olay kısmı). Su (609: "أجرت الترك الماء"), ganimet/şeref vaadi (609) ve gece planı 609–610'da var. Saldırının sonucu 610'da: "ثم انهزم المشركون", ertesi gün "فرجع الترك من الغد". "Tahkimat" yorumu metinde geçmiyor; Doc'ta yorum olarak kalmalı.
+- [300] (608–609, m.5): UYUMLU. Rehinelerin öldürülmesi (609 üst kısım), iki haberci (609: "رجلا من العرب ورجلا من العجم").
+- [302] (610, m.1): UYUMLU. Geri çekilme, bineğin arkasına vurulması ("عجز دابة المسيب"), savaşçıların inmesi ("ترجل رجال").
+- [303] (610, m.2): UYUMLU. Münadi emri, "حسبة", 40 dirhem, kaleye yönelme ("فقصدوا جميعا القصر").
+- [304] (610, m.3): DÜZELTİLDİ (Doc v20'de). Metinde "ترك خاقان" var; yiyecek ve Semerkant'a gitme yönü 610'da ("فأتاهم بطعام", "فخرجوا نحو سمرقند"). "Kûy Hakan" kaldırıldı. "karşı taraf dönmeden" ifadesi metinde yok, gövdeden çıkarıldı.
+- [305] (610, Arapça tarama): DÜZELTİLDİ. Ad "Türk Hakanı" olarak düzeltildi. Hilâl el-Harîrî 610'da ("هلال الحريري", "فاحتمله", "فبرأ") UYUMLU.
+- [306] (612, m.6): UYUMLU (önceki oturum).
+- [307] (612, m.7): UYUMLU (önceki oturum).
+- [308] (611–612, m.4): UYUMLU. "Kale tanığı" 612'de: "رجل شهد ليلة قصر الباهلي" (Abdullah b. Muhammad'ın aktardığı tanık); "ظننا أن القيامة قد قامت" = "kıyamet koptu" sanısı. "İçeriden tanıklık" uygun. Ayrıca 611'de "لم يكن الذين جاءوا من الإنس" ("gelenler insandan değildi") ifadesi var; konuşanın kim olduğu bu kesitte açık değil. Doc v20'de bu cümle yoktu; eklenmedi. İstenirse konuşmacı belirlenip eklenebilir.
+- [309] (611–612, m.5): DÜZELTİLDİ (Doc v21). Muâviye (611) yaralanıyor, Saîd onu Şeddâd b. Hulayd'a teslim ediyor ("ليحاسبه ويستأذنه"). 612'de "فكفّوه عنى، فخلّاه" ile serbest bırakıldığı yazılıyor. Eski "mali hesabın sonucu hakkında bilgi yoktur" ifadesi yanlıştı; "serbest bırakıldığı... miktar verilmez" olarak değiştirildi. "Mali borcun iptali" ve "muhasebe sonucu" yorumları metinde yok, kaldırıldı.
+- [310] (612, Arapça tarama): UYUMLU (önceki oturum).
+- [311]–[314] (613): önceki oturumda kontrol edildi; 613 üzerinden UYUMLU (ayrıntı aşağıdaki turlarda).
+
+## Dipnot düzeyi kontrol — üçüncü tur (614, 615, 616 açıldı)
+
+- [311] (613–614, m.3): UYUMLU. 614'te "إنما السغد بستان أمير المؤمنين" tekrarı; ertesi yıl (العام المقبل) ile "ردّ ذراري السبي"; El-Hecrî'nin şiiri: "وسيفك مغمد" (614).
+- [312] (613–614, m.4): UYUMLU. 614'te "ثم يتحصّن في بعض هذه القلاع" ve "لا تسمعن هذا أحدا". Tehdit olarak anlatılıyor; gerçekleşmiş ayaklanma yok.
+- [315] (614, m.5): UYUMLU. Altın tozu sütle karıştırılıp Hayyân'a içirilmesi; "ثم عاش حيان أربعة أيام ومات في اليوم الرابع".
+- [317] (615, m.6): UYUMLU. "لم يرفع من الخراج شيئا" (615 üst); İbn Hübeyre: "إنما وجهه لحيازة أموال بني المهلب" (615 alt); "هذا أعجب من الأول".
+- [318] (615, Arapça tarama): UYUMLU. "وذكر علي بن محمد" (615).
+- [319] (616, m.1): UYUMLU. "فلم يلبث أن جاءه عزل ابن هبيرة عماله والغلظة عليهم" (616).
+- [320] (616–617, m.2): KISMEN. 616'da "دعاة"/"من أنتم؟ قالوا: من التجار" ve açık biat lafzı yok; Horasanlı tanıklar kısmı 617'de, açılmadı.
+- [316] (613–614) ve [321] (616–617) Arapça tarama notları: kaynak sayfa aralıkları 613–614 ve 616–617 olarak doğru; 616–617 kısmı için 617 açılmalı.
+
+Ayrıca [299] düzeltme notu, [304]/[305] ad düzeltmesi ve [308]/[309] kısmi uyum yukarıdaki ikinci turda kayıtlı.
+
+## Dipnot düzeyi kontrol — dördüncü tur (617, 618, 619, 620 açıldı)
+
+- [322] (617, m.3): UYUMLU. Yezîd b. Ebî Müslim'in öldürülmesi; İslam'a girenlerin cizyesinin yeniden alınması ("وضع الجزية على رقابهم على نحو ما كانت تؤخذ منهم وهم على كفرهم"). Haccâc'a benzetme metinde "بسيرة الحجاج" ile var.
+- [323] (617, m.4): DÜZELTME GEREKİYOR. Mektup "إلى يزيد بن عبد الملك" yazılmış (halifeye); dipnot "Muhammed b. Yezîd'e yazılan mektup" diyor. Muhammed b. Yezîd, ordudaki mevlâ komutanı (617, "وهو محمد بن يزيد مولى الأنصار"). Ayrıca "Biz itaatten elimizi çekmedik" ve "ما لا يرضى الله والمسلمون" 617'de var.
+- [324] (618, m.5): UYUMLU. Yıl sonu listesi; "وعلى خراسان سعيد خذينة" (618).
+- [326] (619–620, m.1): BÜYÜK ÖLÇÜDE UYUMLU. 619: Saîd Huzeyne azli; Saîd b. Amr el-Haraşî'nin atanması; Semerkant'ta bin süvari ("خلّف بسمرقند ألف فارس"). "Sefere çıkmışken haber ulaşır" ifadesi 619'un ilk kısmında görülmedi; kontrol edilmeli.
+- [327] (620, m.2): UYUMLU. "ولم يذكر الحرشي" (İbn Hübeyre'nin isim listesi, "يوم العقر"); halifenin Horasan'a atama emri.
+- [328] (619–620, Arapça tarama): UYUMLU.
+
+Bu turda açılan sayfalarda [329]–[340] için 621–624 gerekiyor (aşağıda ayrı bölüm).
+
+## Dipnot düzeyi kontrol — beşinci tur (621, 622, 623, 624 açıldı) ve özet
+
+- [329] (621, m.4): UYUMLU. Kalma önerisi (vergi, rehine: "واضمنوا له خراج... ارهائن"); Hucende'ye sığınma ve bağışlanma talebi (621).
+- [330] (621, m.5): UYUMLU. Fergana hükümdarı Târ'a başvuru ("ملك فرغانة الطار").
+- [331] (620–621, m.3): UYUMLU. Seferberlik konuşması, "بنصر الله وعز الإسلام" (621).
+- [332] (620–621, m.6): UYUMLU. Yıllık liste (620, Horasan: Haraşî); "قد مضى ذكره قبل" (620) — Ebû Bekir b. Hazm/Osman b. Hayyân geri göndermesi.
+- [333] (621, Arapça tarama): UYUMLU.
+- [334] (622, m.1): UYUMLU. "فرغ لنا"/"سموا لي رستاقا... أربعين يوما... عشرين يوما"; Kuteybe'nin İsâm'ı bırakması (622).
+- [335] (622, m.2): UYUMLU. "وليس لكم على عقد ولا جوار حتى تدخلوه".
+- [336] (622, m.3): UYUMLU. "وقد قيل: إن ابن هبيرة بعث إليهم..." (622).
+- [337] (622, m.4): KISMEN, İFADE DÜZELTİLMELİ. Üç öneri (öldürme, Şâş nehrini kesme, "أعطوهم") metinde var. Ancak "ilk iki önerinin uygulanmadığı açıkça belirtilir" metinde açıkça yazılmamış; Kârzenc'in tekliflerine cevap "لا" olarak geçiyor, uygulama yorumu çıkarım.
+- [338] (622, m.5): UYUMLU. Divaştî Bucinciket'ten Ebgar kalesine; Kârzenc ve Soğdlular Hucende'ye.
+- [339] (623–624, fihrist): UYUMLU. Fihrist başlıkları ve sayfa aralıkları görüntüden okundu.
+- [340] (622, Arapça tarama): UYUMLU.
+- [320] (616–617, m.2): UYUMLU. 617: "فجاء أناس من أهل خراسان ... نحن نعرفهم ... فخلّى سبيلهم" (Horasanlı tanıklar, serbest bırakma).
+- [323] (617, m.4): DÜZELTME. "إلى يزيد بن عبد الملك" — halifeye; dipnot "Muhammed b. Yezîd'e" diyor.
+- [326] (619–620, m.1): KISMEN. "sefere çıkmışken" ifadesi 619'da bu kısımda görülmedi.
+
+ÖZET (bu oturumda görüntüyle yapılan kontroller):
+- Düzeltme gerekenler (v21 sonrası): [304] ve [305] ("Kûy Hakan" → "Türk Hakanı", s.610) düzeltildi. [309] "mali hesabın sonucu" ifadesi, 612'deki "فخلّاه" nedeniyle düzeltildi. [308] "kale tanığı" 612'de doğrulandı; "insan olmadığı" cümlesi Doc'ta yok. [323] muhatap ve [337] "açıkça" düzeltmeleri önceki turda yapıldı; [326] "sefere çıkmışken" metinde doğrulanmadı, kaldırıldı.
+- ESKİ (silinecek): "[299] 'sonucu anlatılmaz' yanlış" bu turun önceki hâli; 610'da bozgun ve ertesi gün dönüş anlatılıyor, Doc v20'de düzeltildi.
+- Doğrulanan: [297], [298], [300], [302], [303], [306], [307], [311]–[315], [317]–[322], [324], [327]–[336], [338]–[340]; [316], [318], [321], [325], [328], [333] Arapça tarama notları da sayfa aralığı olarak doğru.
+- Doğrulanmayan (bu oturumda görüntü açılmadı): [286]–[296] (598–607; 607 açılmadı), [301], [305] dışında 598–606 dipnotlarının aday düzeyi kontrolü (önceki oturumda P1–P5 bölüm kontrolü yapıldı, aday düzeyi değil).
+- Ek bulgu: 622 sayfasının altında "تم الجزء السادس من تاريخ الطبري، ويليه الجزء السابع، وأوله: ذكر حوادث سنة أربع ومائة" yazıyor. Yani Cilt 6 103 H. ile biter, Cilt 7 104 H. ile başlar. Bu, Wikisource Cilt 7'nin 104 H. ile başlamasıyla uyumlu.
+
+## Dipnot düzeyi kontrol — altıncı tur (604, 605, 606, 607 açıldı): [286]–[296]
+
+- [286] (604–605, m.2): UYUMLU. 604 altı: "فلما فرغ مسلمة ... من حرب يزيد بن المهلب، جمع له ... ولاية الكوفة والبصرة وخراسان".
+- [287] (605, m.3): UYUMLU. "أن يستعرض أهل البصرة" (Abdurrahman b. Selim); Ömer b. Yezîd: "لو رماك أهل البصرة بالحجارة"; "أنظرنا عشرة أيام"; haber Mesleme'ye gönderiliyor.
+- [288] (605, m.4): UYUMLU. "متنعما" ... "معلقا سكينا في منطقته"; "متزوجا بابنة مسلمة".
+- [289] (604, m.1): UYUMLU. Mersiye: "نكافئه باليوم الذي كان قدما", "إن نلق للعباس", "إنا لنقرى الضيف".
+- [290] (606, m.5): UYUMLU. "كفروا"; "عادوا إلى الصلح"; "فاعتذروا... بأن جبنوا عاملهم علباء بن حبيب العبدي".
+- [291] (605–606, m.6): UYUMLU. "لا يؤدون إلا أن تبسط عليهم"; Cehm b. Zahr'a iki yüz kırbaç; halkın tekbiri ("فكبر أهل السوق").
+- [292] (604–606, Arapça tarama): UYUMLU.
+- [293] (607, m.2): UYUMLU. "شاورت المشركين فأشاروا عليك بمن لا يخالفهم ولا بأشباههم"; Saîd'in "خذ العفو وأمر بالعرف وأعرض عن الجاهلين".
+- [294] (608, m.3): UYUMLU. "فطمع فيه الترك، فجمع له خاقان الترك"; "أراد عظيم من عظماء الدهاقين أن يتزوج امرأة من باهلة... فأبت"; "مائة أهل بيت"; "أربعين ألفا"; "سبعة عشر رجلا رهينة".
+- [295] (607, m.1): UYUMLU. "من بقي منهم" (hayatta kalanlar); Saîd: "قبح الله الزبير، فإنه قتل جهما".
+- [296] (607–608, Arapça tarama): UYUMLU.
+
+Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gibi kayıtlar, metindeki isim ve sayılar açısından da uyumlu. (v21: [298] p0609 ile doğrulandı.)
+
+## Son adımlar (v19 dışa aktarımı: scratch_text/488_v19.txt)
+
+- Numara bütünlüğü: 307 tanım, her biri tam bir kez referanslı; eksik ya da fazla yok.
+- [350]–[356] gövdeleri: kısa künyeler ("Şeriatî, Şehadet, s. 42." vb.). Sayfalar Şehadet künyesindeki "ss. 23, 42–43, 45–46" ile uyumlu. Düzeltme gerekmedi.
+- Yerleşim ölçümü: [286]–[340] içinde 26 numara cümle içinde/sonunda; 29 numara paragraf sonunda (17 aday + 12 kaynak/özet notu). "33 taşındı / 22 paragraf sonu" ve "29 taşındı" iddiaları bu ölçümle eşleşmiyor; düzeltildi (inventory satır 150, aday listesi satır 10).
+- Anchor kontrolü (sadece okuma; Doc değiştirilmedi): Cümle içinde yerleşen notların çoğu konuyla uyumlu ([287], [288], [293], [294], [297]–[299], [302]–[304], [307], [311], [312], [315], [317], [320], [322], [323], [326], [327], [329], [330], [337]).
+- Paragraf sonu kümelerinde konu uyumsuzluğu var: [289], [290] (mersiye/korkaklık, para cümlesinin altında); [300] (rehine/haberci, komutan vaadi cümlesinin altında); [308], [309] (kalma/kaçma cümlesinin altında); [313], [314] (Şu'be/cariye, "doğrulanmamıştır" cümlesinin altında); [324] (yıl sonu listesi); [331], [332] (seferberlik/kronoloji); [334]–[336] (vadi/ahit/kalma teklifi, "ayrıldıkları söylenir" altında); [338], [339] (güzergâh/fihrist, "terk ederseniz yok olursunuz" altında). Bu, "uygun cümle yok, paragraf sonunda bırak" kararının sonucudur. Okuyucu için yanıltıcı olabilir.
+- Yerleşim düzeltmesi yapılmadı. Seçenekler: (a) olduğu gibi bırakmak ve Ek 8'de belirtmek; (b) bu notları "paragraf genel notu" olarak yeniden etiketlemek; (c) doğru cümlelere taşımak (yeni referans ve ID değişikliği gerektirir).
+
+## Karar (sen seç): (b) yöntemi uygulandı — v20
+İşaretli dipnotlar: [289], [290], [300], [308], [309], [313], [314], [324], [331], [332], [334], [335], [336], [338], [339] başına "Paragraf genel notu." eklendi. Export doğrulaması: 15/15, tanım/referans bütünlüğü tamam (`scratch_text/488_v20.txt`).
+
+## Doğrulama güncellemesi — v21 (p0609–p0612 bu turda açıldı)
+- Doc 488 v21: `scratch_text/488_v21.txt` (735873 byte). 307 tanım, tek referans, 15 "Paragraf genel notu." işareti yerinde, "Kûy" 0.
+- Değişiklik: [309] "mali hesabın sonucu hakkında metinde ayrı bir bilgi yoktur" → "serbest bırakıldığı (“فخلّاه”) yazılır; mali yükümlülüğün miktarı ve hesabın kapanış biçimi verilmez." (612 kaynağına göre.)
+- Açık kalan: [308] içindeki "içeriden tanıklık" başlığı 612 ile uyumlu; 611'deki "gelenler insan değildi" ifadesinin konuşmacısı belirlenmedi.
+- Görüntüyle doğrulanmamış tek iddia: [302] "saldırının sonucu" ile [299] "ertesi gün dönüş" 610'da görüldü; bu iki ifade doğrulandı.
