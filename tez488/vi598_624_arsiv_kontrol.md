@@ -183,3 +183,10 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - Bu kümede s.598–624 yok. p.609–612 karşılaştırması bu görüntülerle yapılamaz.
 - Biçim (sayfa başlığı, "سنة ١٠١" üstbilgisi, sayfa numarası yeri) arşiv görüntüleriyle aynı düzen; ancak aynı basım/edisyon olduğu kesinleşmedi. `1jFZ` PDF ile ilişki kurulmadı.
 - Gerekli: s.598–624 görüntüleri (özellikle 609–612) ya da `1jFZ` PDF'nin workspace'e yüklenmesi.
+
+## Alternatif kaynak: Internet Archive, Dar al-Ma'arif Tarih-i Taberî (trm08_202211), Cilt VI = trm06_text.pdf (636 sayfa, OCR metin katmanı)
+- Metin katmanı satır bazında ters sıralı; kontrol ters çevrilmiş ifadelerle yapıldı.
+- Eşleşmeler (PDF sayfa indeksi): 608 "فأتاهم ترك خاقان"; 610 "وأتاه ... ترك خاقان" ve "فخرجوا نحو سمرقند / لا يرجعوا في آثاركم"; 611 "فمن مثل المسيب" ve "حامي المسيب"; 612 "فكفوه عنى، فخلاه" ve "ظننا أن القيامة قد قامت".
+- Sonuç: Doc 488'in s.608–612 iddialarındaki ad (Türk Hakanı), yiyecek/Semerkant yönü, kale tanığının "kıyamet" sanısı ve [309] serbest bırakılma ifadesi bu metinle uyumlu.
+- Sınırlar: Bu, görüntü değil OCR metin katmanıdır. Sayfa eşleşmesi içerik üzerinden yapıldı; sayfa başlığındaki basılı numara OCR'da okunamadı. Dar al-Ma'arif baskısı ile Doc'un kullandığı "VI, s." numaralaması arasındaki ilişki doğrulanmadı. "ثم انهزم المشركون" ifadesi bu katmanda bulunamadı (OCR).
+- [301] ve [305] "basılı s. 610 / 608–609" iddialarının basım eşleşmesi hâlâ kesinleşmedi.
