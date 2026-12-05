@@ -84,7 +84,7 @@ Kaynak notu güncellemesi önerisi:
 - [317] (615, m.6): UYUMLU. "لم يرفع من الخراج شيئا" (615 üst); İbn Hübeyre: "إنما وجهه لحيازة أموال بني المهلب" (615 alt); "هذا أعجب من الأول".
 - [318] (615, Arapça tarama): UYUMLU. "وذكر علي بن محمد" (615).
 - [319] (616, m.1): UYUMLU. "فلم يلبث أن جاءه عزل ابن هبيرة عماله والغلظة عليهم" (616).
-- [320] (616–617, m.2): KISMEN. 616'da "دعاة"/"من أنتم؟ قالوا: من التجار" ve açık biat lafzı yok; Horasanlı tanıklar kısmı 617'de, açılmadı.
+- [320] (616–617, m.2): (ilk tur, GÜNCEL DEĞİL: aşağıdaki beşinci tur özetinde 617 Horasanlı tanıklar bölümü UYUMLU olarak doğrulandı.) 616'da "دعاة"/"من أنتم؟ قالوا: من التجار" ve açık biat lafzı yok; Horasanlı tanıklar kısmı 617'de, açılmadı.
 - [316] (613–614) ve [321] (616–617) Arapça tarama notları: kaynak sayfa aralıkları 613–614 ve 616–617 olarak doğru; 616–617 kısmı için 617 açılmalı.
 
 Ayrıca [299] düzeltme notu, [304]/[305] ad düzeltmesi ve [308]/[309] kısmi uyum yukarıdaki ikinci turda kayıtlı.
@@ -116,13 +116,13 @@ Bu turda açılan sayfalarda [329]–[340] için 621–624 gerekiyor (aşağıda
 - [340] (622, Arapça tarama): UYUMLU.
 - [320] (616–617, m.2): UYUMLU. 617: "فجاء أناس من أهل خراسان ... نحن نعرفهم ... فخلّى سبيلهم" (Horasanlı tanıklar, serbest bırakma).
 - [323] (617, m.4): DÜZELTME. "إلى يزيد بن عبد الملك" — halifeye; dipnot "Muhammed b. Yezîd'e" diyor.
-- [326] (619–620, m.1): KISMEN. "sefere çıkmışken" ifadesi 619'da bu kısımda görülmedi.
+- [326] (619–620, m.1): (GÜNCELLENDİ) "sefere çıkmışken" metinde yok; Doc'tan kaldırıldı. "azil haberi halka ulaşır" 619–620'de doğrulandı.
 
 ÖZET (bu oturumda görüntüyle yapılan kontroller):
 - Düzeltme gerekenler (v21 sonrası): [304] ve [305] ("Kûy Hakan" → "Türk Hakanı", s.610) düzeltildi. [309] "mali hesabın sonucu" ifadesi, 612'deki "فخلّاه" nedeniyle düzeltildi. [308] "kale tanığı" 612'de doğrulandı; "insan olmadığı" cümlesi Doc'ta yok. [323] muhatap ve [337] "açıkça" düzeltmeleri önceki turda yapıldı; [326] "sefere çıkmışken" metinde doğrulanmadı, kaldırıldı.
 - ESKİ (silinecek): "[299] 'sonucu anlatılmaz' yanlış" bu turun önceki hâli; 610'da bozgun ve ertesi gün dönüş anlatılıyor, Doc v20'de düzeltildi.
 - Doğrulanan: [297], [298], [300], [302], [303], [306], [307], [311]–[315], [317]–[322], [324], [327]–[336], [338]–[340]; [316], [318], [321], [325], [328], [333] Arapça tarama notları da sayfa aralığı olarak doğru.
-- Doğrulanmayan (bu oturumda görüntü açılmadı): [286]–[296] (598–607; 607 açılmadı), [301], [305] dışında 598–606 dipnotlarının aday düzeyi kontrolü (önceki oturumda P1–P5 bölüm kontrolü yapıldı, aday düzeyi değil).
+- Doğrulanmayan (ilk tur notu, GÜNCEL DEĞİL: 604–607 altıncı turda açıldı ve [286]–[296] doğrulandı): [301], [305] dışında 598–606 dipnotlarının aday düzeyi kontrolü (önceki oturumda P1–P5 bölüm kontrolü yapıldı, aday düzeyi değil).
 - Ek bulgu: 622 sayfasının altında "تم الجزء السادس من تاريخ الطبري، ويليه الجزء السابع، وأوله: ذكر حوادث سنة أربع ومائة" yazıyor. Yani Cilt 6 103 H. ile biter, Cilt 7 104 H. ile başlar. Bu, Wikisource Cilt 7'nin 104 H. ile başlamasıyla uyumlu.
 
 ## Dipnot düzeyi kontrol — altıncı tur (604, 605, 606, 607 açıldı): [286]–[296]
@@ -167,3 +167,7 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 ## Dipnot numaralama kontrolü — v21
 - Tanımlar [100]–[406] arasında kesintisiz; toplam 307 tanım ve 307 referans. Eksik, fazla ya da çift numara yok.
 - Önceki "406 tanım" ifadesi yanlış okundu: 406, en büyük numara. Envanter düzeltildi.
+
+## Açık kayıt temizliği — v21 sonrası
+- Yukarıda "KISMEN" veya "açılmadı" ile işaretli ilk tur satırlarının bir kısmı sonraki turlarda kapandı: [320] (617), [326] (619–620), [286]–[296] (604–607). Bu satırlar "GÜNCEL DEĞİL" veya "GÜNCELLENDİ" notuyla işaretlendi.
+- Kalan gerçek açık maddeler: 1jFZ PDF'nin sayfa karşılaştırması (isteğe bağlı) ve [301]/[305] Arapça tarama notlarının edisyon eşleşmesi (doğrulanmadı, kaynak kısıtı).
