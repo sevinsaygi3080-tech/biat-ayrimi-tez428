@@ -177,3 +177,9 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - Ham baytlar inline base64 olarak alınırsa ~5,4 MB; bağlam sınırı nedeniyle pratik değil.
 - `google_drive/02_tabariVI.zip` (PNG sayfa görüntüleri, "tabariVI_*_pdfNNN") farklı bir tarama seti; 1jFZ ile aynı dosya olduğu doğrulanmadı, karşılaştırma için kullanılmadı.
 - Sonuç: 1jFZ karşılaştırması yapılmadı. Açık madde olarak kalıyor.
+
+## 02_tabariVI.zip — kapsam kontrolü (kullanıcı görüntüleri yükledi: uploads/tabariVI_*.png, 18 dosya)
+- Basılı sayfa numaraları okundu: 576–581 ve 582–589 (yıl ١٠١; Cilt VI), ayrıca 80–82 (yıl ٦٦, başka cilt).
+- Bu kümede s.598–624 yok. p.609–612 karşılaştırması bu görüntülerle yapılamaz.
+- Biçim (sayfa başlığı, "سنة ١٠١" üstbilgisi, sayfa numarası yeri) arşiv görüntüleriyle aynı düzen; ancak aynı basım/edisyon olduğu kesinleşmedi. `1jFZ` PDF ile ilişki kurulmadı.
+- Gerekli: s.598–624 görüntüleri (özellikle 609–612) ya da `1jFZ` PDF'nin workspace'e yüklenmesi.
