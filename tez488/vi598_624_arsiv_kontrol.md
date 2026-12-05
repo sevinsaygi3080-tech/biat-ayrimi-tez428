@@ -158,3 +158,8 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - Değişiklik: [309] "mali hesabın sonucu hakkında metinde ayrı bir bilgi yoktur" → "serbest bırakıldığı (“فخلّاه”) yazılır; mali yükümlülüğün miktarı ve hesabın kapanış biçimi verilmez." (612 kaynağına göre.)
 - Açık kalan: [308] içindeki "içeriden tanıklık" başlığı 612 ile uyumlu; 611'deki "gelenler insan değildi" ifadesinin konuşmacısı belirlenmedi.
 - Görüntüyle doğrulanmamış tek iddia: [302] "saldırının sonucu" ile [299] "ertesi gün dönüş" 610'da görüldü; bu iki ifade doğrulandı.
+
+## Drive PDF kararı — 1jFZyH8EJGAWRk2FLI9C-2fjvOAWHFVcl
+- Dosya: "Tarihut-Taberî 6 (Taberî) (z-library.sk, 1lib.sk, z-lib.sk).pdf", 5,4 MB, Drive klasörü 1GBOQldd1Qn5H1C7THF06ghn6ZiyOBZPZ.
+- Karar: Bu PDF s.598–624 için birincil sayfa kaynağı olarak kullanılmadı. Gerekçe: z-library kopyasının basılı edisyonu ve sayfa karşılığı doğrulanmadı; "[B]/[E-VI] sayfa/lafız eşleşmesi doğrulanmamıştır" notu bu kopya için de geçerli. Kontrol görüntüleri (scratch_archive_vi/p0604–p0624) ve Doc 488'deki sayfa atıfları bu PDF'e dayandırılmadı.
+- Açık: PDF'nin p.609–612 metni görüntülerle karşılaştırılmadı. Karşılaştırma yapılırsa bu kayda sonuç eklenecek.
