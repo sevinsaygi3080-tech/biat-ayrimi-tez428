@@ -163,3 +163,7 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - Dosya: "Tarihut-Taberî 6 (Taberî) (z-library.sk, 1lib.sk, z-lib.sk).pdf", 5,4 MB, Drive klasörü 1GBOQldd1Qn5H1C7THF06ghn6ZiyOBZPZ.
 - Karar: Bu PDF s.598–624 için birincil sayfa kaynağı olarak kullanılmadı. Gerekçe: z-library kopyasının basılı edisyonu ve sayfa karşılığı doğrulanmadı; "[B]/[E-VI] sayfa/lafız eşleşmesi doğrulanmamıştır" notu bu kopya için de geçerli. Kontrol görüntüleri (scratch_archive_vi/p0604–p0624) ve Doc 488'deki sayfa atıfları bu PDF'e dayandırılmadı.
 - Açık: PDF'nin p.609–612 metni görüntülerle karşılaştırılmadı. Karşılaştırma yapılırsa bu kayda sonuç eklenecek.
+
+## Dipnot numaralama kontrolü — v21
+- Tanımlar [100]–[406] arasında kesintisiz; toplam 307 tanım ve 307 referans. Eksik, fazla ya da çift numara yok.
+- Önceki "406 tanım" ifadesi yanlış okundu: 406, en büyük numara. Envanter düzeltildi.
