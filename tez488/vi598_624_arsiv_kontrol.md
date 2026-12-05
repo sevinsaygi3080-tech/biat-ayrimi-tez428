@@ -171,3 +171,9 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 ## Açık kayıt temizliği — v21 sonrası
 - Yukarıda "KISMEN" veya "açılmadı" ile işaretli ilk tur satırlarının bir kısmı sonraki turlarda kapandı: [320] (617), [326] (619–620), [286]–[296] (604–607). Bu satırlar "GÜNCEL DEĞİL" veya "GÜNCELLENDİ" notuyla işaretlendi.
 - Kalan gerçek açık maddeler: 1jFZ PDF'nin sayfa karşılaştırması (isteğe bağlı) ve [301]/[305] Arapça tarama notlarının edisyon eşleşmesi (doğrulanmadı, kaynak kısıtı).
+
+## 1jFZ PDF karşılaştırması — denendi, yapılamadı
+- `download_file` (return_download_url=true) dosya adını döndürdü ama indirilebilir bir URL vermedi; PDF workspace'e düşmedi.
+- Ham baytlar inline base64 olarak alınırsa ~5,4 MB; bağlam sınırı nedeniyle pratik değil.
+- `google_drive/02_tabariVI.zip` (PNG sayfa görüntüleri, "tabariVI_*_pdfNNN") farklı bir tarama seti; 1jFZ ile aynı dosya olduğu doğrulanmadı, karşılaştırma için kullanılmadı.
+- Sonuç: 1jFZ karşılaştırması yapılmadı. Açık madde olarak kalıyor.
