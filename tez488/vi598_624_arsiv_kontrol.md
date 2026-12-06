@@ -317,3 +317,31 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - "Tahliye emri, taşıma ücreti" kaldırıldı (görüntüde doğrulanmadı). Yerine: "Türk Hakanı’nın yiyecek yardımı ve Hilâl el-Harîrî’nin taşınıp iyileşmesi" (basılı 610: "وأتاهم بطعام", "فاحتمله، فبرأ").
 - Export: scratch_text/488_v27.txt (736111 bayt).
 - v28: [326]'nın gövde metnindeki aynı doğrulanmamış cümle ("Yeni valinin önceki görevlilere dokunmadığı kaydı ...") kaldırıldı. Export: scratch_text/488_v28.txt (735949 bayt).
+
+## Basılı 598–607 görsel eşleme (JP2: trm06_pdf0597..0606.jpg = basılı 598..607)
+- [272] (598): "قتل يزيد وحبيب ومحمد", Mufaddal'ın toplaması → uyumlu.
+- [273] (599): el-Uryân'ın sözleri, şiir, Husayn b. Humâm'ın aracılığı → uyumlu.
+- [274] (598–599): otuz Temîmli, geç gelen durdurma emri ("فجاء رسول ... عافية الأسراء") → uyumlu.
+- [275] (599–600): Muâviye b. Yezîd'in 32 esir öldürmesi ("اثنين وثلاثين أسيرا") → uyumlu; "esirlerden birinin babasının öldüğü" ayrıntısı bu sayfalarda doğrulanmadı (KISMİ).
+- [276] (600): Mühelleb ailesinin Basra'da toplanması, gemiler, Veddâ‘ b. Humeyd → uyumlu.
+- [277] (600): İbn el-Karrâr el-Abdî'nin uyarısı ("أشير عليكم ألا تفارقوا سفنكم") → uyumlu.
+- [278] (598–600): Taberî atfı → uyumlu.
+- [279] (601): "كأنه أراد أن يتأمر عليهم" → uyumlu.
+- [280] (601–602): Verd b. Abdullah'ın emanı; "صاحب خلاف وشقاق ونفاق ونفار في كل فتنة" → uyumlu.
+- [281] (602): Mervân'ın kadınları öldürme önerisi ve Mufaddal'ın reddi ("أتقتل أخواتك ونساء أهل بيتك") → uyumlu.
+- [282] (602): Veddâ‘ Kındâbîl'e girişi engeller ("فمنعهم وداع بن حميد دخول قنداييل"); "رفع لهم راية الأمان" → Türkçe "eman sancağı kaldırılır" (sancak kaldırmak = raise) uyumlu; ifade netleştirilebilir.
+- [283] (602–603): "حتى قتلوا من عند آخرهم", "فلحقا بخاقان ورتبيل", başın teşhiri → uyumlu.
+- [284] (603): Sâbit Kutna'nın mersiyesi ("حين بلغه قتل يزيد بن المهلب") → uyumlu.
+- [285] (601–603): Taberî atfı → uyumlu.
+- [286] (604): Mesleme'ye Kûfe, Basra, Horasan verilmesi ("ولاية مسلمة بن عبد الملك على العراق وخراسان") → uyumlu.
+- [287] (605): Abdurrahman b. Salim'in halkı "يستعرض" planı; Ömer b. Yezîd'in "أنظرنا عشرة أيام" ertelemesi → uyumlu.
+- [288] (605): Saîd b. Abdülaziz, "كان سعيد متزوجا بابنة مسلمة", "لينا سهلا متنعما" → uyumlu.
+- [289] (604): Mersiye, "العباس" → uyumlu.
+- [290] (606): Şu'be'nin Soğdluları ve Arapları suçlaması ("ما أرى فيكم جريحا ... ولا أسمع فيكم أنة") → uyumlu.
+- [291] (605–606): "لا يؤدّون إلا أن تبسط عليهم" → alıntı uyumlu; kefalet ve işkence ("عذبوا ... حتى أشرفوا على الموت") → uyumlu.
+- [292] (604–606): Taberî atfı → uyumlu.
+- [293] (607): "لو لم تخرج علينا لكففنا ... شاورت المشركين" ve dihkan danışması → uyumlu.
+- [294] (608): daha önce doğrulandı.
+- [295] (607): Saîd'in "قبح الله الزبير، فإنه قتل جهما" → uyumlu.
+- [296] (607–608): Taberî atfı → uyumlu.
+- Sonuç: 272–296 görüntüyle büyük ölçüde doğrulandı. Tek kısmi ayrıntı: [275] "babası" ayrıntısı. Doc'ta değişiklik gerekmedi.
