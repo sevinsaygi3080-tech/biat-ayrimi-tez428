@@ -250,3 +250,15 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - Transkripsiyonda editoryal hatalar var: "الحراث", "اعلحارث", "فقتل كذك", "قال علي:،" gibi artefaktlar; düzeltilmemiş metin işareti görülüyor.
 - Birebir aktarım: 117 parçanın yalnızca 5'i okundu; referans bir basımla karşılaştırılmadı. Birebir olduğu doğrulanmadı; yalnızca "örnek okumada yazım hataları var" bulgusu kesin.
 - Sonuç: Wikisource Cilt VII, bu tezin Cilt VI atıfları için kaynak olarak kullanılmamalı.
+
+## GÖRSEL DOĞRULAMA — Dâru'l-Maârif Cilt VI (Internet Archive trm06_jp2.zip, JP2 sayfa görüntüleri)
+Önceki "JBIG2 sınırı" notu bu kontrol için geçersiz: JP2 arşivinden sayfalar çıkarıldı (scratch_wiki/trm06_*.jpg).
+- Dosya numarası ↔ basılı sayfa: PDF dizini = basılı sayfa − 1 (0607→608, 0608→609, 0609→610, 0610→611, 0611→612, 0612→613). Önceki "PDF indeksi = basılı" varsayımı YANLIŞTIR.
+- Basılı 608: "فأتاهم ترك خاقان", "أربعين ألفا", "سبعة عشر رجلا رهنا", "أربعة آلاف", "ألف وثلاثمائة" → [294], [297], [301] destekleniyor.
+- Basılı 609: "فبعث المسيب رجلين", "قد أجمعنا على تسليم نسائنا" → [298] "أجمعنا" ifadesi görüntüyle doğrulandı; "anlaştık" kaldırma kararı destekleniyor.
+- Basılı 610: "وأتوا ترك خاقان", "لا يرجعوا في آثاركم" → [304] destekleniyor.
+- Basılı 611: "المسيب" (شعر: حامى المسيب والخيلان) → [310] ile "المسيب" ilişkisi görüntüde var.
+- Basılı 612: "فكفوه عني فخلاه", "ظننا أن القيامة قد قامت" → [308], [309] destekleniyor.
+- Basılı 613: "فكفّوهم ووزّعوهم" (613) → [313]–[314] civarı ile uyumlu; ayrıntılı eşleme yapılmadı.
+- Şâmile [G] ص608–612 numaraları basılı numaralarla eşleşiyor (görsel olarak doğrulandı).
+- Doc'taki atıf mantığı: "basılı s." atıfları basılı sayfa numarasıdır; PDF dizini kullanılmamalı.
