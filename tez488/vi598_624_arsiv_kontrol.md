@@ -1,4 +1,4 @@
-> **UYARI (v23):** Bu dosyadaki "ikinci tur" ve "p0609–p0611 görüntüyle doğrulandı" ifadeleri GEÇERSİZDİR; p0609–p0611 görüntüleri bu iddiaların kaynağı değildir ve açılmamıştır. Güncel doğrulama: Şâmile [G] ص608–612 (bkz. sondaki "Kalan kontrol — v23" ve "Şâmile [G] s.609–612 eşleme" bölümleri). [298] "altıncı tur" uyum iddiası da yeniden kontrol edilmelidir.
+> **GÜNCEL DURUM (v28):** Bu dosyanın kesin kanıtları sondaki bölümlerdedir: "Basılı 598–607 görsel eşleme", "Basılı 615–624 görsel eşleme", "Basılı 613–614 dipnot eşlemesi", "GÖRSEL DOĞRULAMA — Dâru'l-Maârif Cilt VI" ve "v25–v27" bölümleri. Sayfa eşlemesi: basılı sayfa = PDF dizini + 1. Etiketli "ESKİ TUR" bölümleri ara kayıttır ve güncel değildir.
 
 # Taberî VI 598–624: arşiv taraması ile özet paragraf kontrolü
 
@@ -59,7 +59,7 @@ Kaynak notu güncellemesi önerisi:
 - Dipnot kaynak notlarında ([292], [296], [301], [305], [310], [316], [318], [321], [325], [328], [333], [340]) "Tarama edisyonu ve [B]/[E-VI] sayfa/lafız eşleşmesi doğrulanmamıştır" ifadesi var.
 - Arşiv taramasında 598–622 basılı sayfa numaraları doğrulandı (basılı = jp2 + 1). Bu, "sayfa eşleşmesi" kısmını kapatır. Lafız eşleşmesi ve [B]/[E-VI] kodunun anlamı hâlâ açık.
 
-## Dipnot düzeyi kontrol — ikinci tur (YENİDEN YAZILDI: p0609–p0612 görüntüleri bu turda açıldı)
+## Dipnot düzeyi kontrol — ikinci tur (YENİDEN YAZILDI: p0609–p0612 görüntüleri bu turda açıldı) [ESKİ TUR — güncel değil]
 
 Önceki "ikinci tur" metni, p0609–p0611'in açıldığını iddia ediyordu; bu doğru değildi. Aşağıdaki sonuçlar, p0609, p0610, p0611 ve p0612 görüntülerinin bu turda açılmasına dayanır. p0608 önceki turda açılmıştı.
 
@@ -78,7 +78,7 @@ Kaynak notu güncellemesi önerisi:
 - [310] (612, Arapça tarama): UYUMLU (önceki oturum).
 - [311]–[314] (613): önceki oturumda kontrol edildi; 613 üzerinden UYUMLU (ayrıntı aşağıdaki turlarda).
 
-## Dipnot düzeyi kontrol — üçüncü tur (614, 615, 616 açıldı)
+## Dipnot düzeyi kontrol — üçüncü tur (614, 615, 616 açıldı) [ESKİ TUR — güncel değil]
 
 - [311] (613–614, m.3): UYUMLU. 614'te "إنما السغد بستان أمير المؤمنين" tekrarı; ertesi yıl (العام المقبل) ile "ردّ ذراري السبي"; El-Hecrî'nin şiiri: "وسيفك مغمد" (614).
 - [312] (613–614, m.4): UYUMLU. 614'te "ثم يتحصّن في بعض هذه القلاع" ve "لا تسمعن هذا أحدا". Tehdit olarak anlatılıyor; gerçekleşmiş ayaklanma yok.
@@ -91,7 +91,7 @@ Kaynak notu güncellemesi önerisi:
 
 Ayrıca [299] düzeltme notu, [304]/[305] ad düzeltmesi ve [308]/[309] kısmi uyum yukarıdaki ikinci turda kayıtlı.
 
-## Dipnot düzeyi kontrol — dördüncü tur (617, 618, 619, 620 açıldı)
+## Dipnot düzeyi kontrol — dördüncü tur (617, 618, 619, 620 açıldı) [ESKİ TUR — güncel değil]
 
 - [322] (617, m.3): UYUMLU. Yezîd b. Ebî Müslim'in öldürülmesi; İslam'a girenlerin cizyesinin yeniden alınması ("وضع الجزية على رقابهم على نحو ما كانت تؤخذ منهم وهم على كفرهم"). Haccâc'a benzetme metinde "بسيرة الحجاج" ile var.
 - [323] (617, m.4): DÜZELTME GEREKİYOR. Mektup "إلى يزيد بن عبد الملك" yazılmış (halifeye); dipnot "Muhammed b. Yezîd'e yazılan mektup" diyor. Muhammed b. Yezîd, ordudaki mevlâ komutanı (617, "وهو محمد بن يزيد مولى الأنصار"). Ayrıca "Biz itaatten elimizi çekmedik" ve "ما لا يرضى الله والمسلمون" 617'de var.
@@ -102,7 +102,7 @@ Ayrıca [299] düzeltme notu, [304]/[305] ad düzeltmesi ve [308]/[309] kısmi u
 
 Bu turda açılan sayfalarda [329]–[340] için 621–624 gerekiyor (aşağıda ayrı bölüm).
 
-## Dipnot düzeyi kontrol — beşinci tur (621, 622, 623, 624 açıldı) ve özet
+## Dipnot düzeyi kontrol — beşinci tur (621, 622, 623, 624 açıldı) ve özet [ESKİ TUR — güncel değil]
 
 - [329] (621, m.4): UYUMLU. Kalma önerisi (vergi, rehine: "واضمنوا له خراج... ارهائن"); Hucende'ye sığınma ve bağışlanma talebi (621).
 - [330] (621, m.5): UYUMLU. Fergana hükümdarı Târ'a başvuru ("ملك فرغانة الطار").
@@ -127,7 +127,7 @@ Bu turda açılan sayfalarda [329]–[340] için 621–624 gerekiyor (aşağıda
 - Doğrulanmayan (ilk tur notu, GÜNCEL DEĞİL: 604–607 altıncı turda açıldı ve [286]–[296] doğrulandı): [301], [305] dışında 598–606 dipnotlarının aday düzeyi kontrolü (önceki oturumda P1–P5 bölüm kontrolü yapıldı, aday düzeyi değil).
 - Ek bulgu: 622 sayfasının altında "تم الجزء السادس من تاريخ الطبري، ويليه الجزء السابع، وأوله: ذكر حوادث سنة أربع ومائة" yazıyor. Yani Cilt 6 103 H. ile biter, Cilt 7 104 H. ile başlar. Bu, Wikisource Cilt 7'nin 104 H. ile başlamasıyla uyumlu.
 
-## Dipnot düzeyi kontrol — altıncı tur (604, 605, 606, 607 açıldı): [286]–[296]
+## Dipnot düzeyi kontrol — altıncı tur (604, 605, 606, 607 açıldı): [286]–[296] [ESKİ TUR — güncel değil]
 
 - [286] (604–605, m.2): UYUMLU. 604 altı: "فلما فرغ مسلمة ... من حرب يزيد بن المهلب، جمع له ... ولاية الكوفة والبصرة وخراسان".
 - [287] (605, m.3): UYUMLU. "أن يستعرض أهل البصرة" (Abdurrahman b. Selim); Ömer b. Yezîd: "لو رماك أهل البصرة بالحجارة"; "أنظرنا عشرة أيام"; haber Mesleme'ye gönderiliyor.
@@ -155,7 +155,7 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 ## Karar (sen seç): (b) yöntemi uygulandı — v20
 İşaretli dipnotlar: [289], [290], [300], [308], [309], [313], [314], [324], [331], [332], [334], [335], [336], [338], [339] başına "Paragraf genel notu." eklendi. Export doğrulaması: 15/15, tanım/referans bütünlüğü tamam (`scratch_text/488_v20.txt`).
 
-## Doğrulama güncellemesi — v21 (p0609–p0612 bu turda açıldı)
+## Doğrulama güncellemesi — v21 (p0609–p0612 bu turda açıldı) [ESKİ TUR — güncel değil]
 - Doc 488 v21: `scratch_text/488_v21.txt` (735873 byte). 307 tanım, tek referans, 15 "Paragraf genel notu." işareti yerinde, "Kûy" 0.
 - Değişiklik: [309] "mali hesabın sonucu hakkında metinde ayrı bir bilgi yoktur" → "serbest bırakıldığı (“فخلّاه”) yazılır; mali yükümlülüğün miktarı ve hesabın kapanış biçimi verilmez." (612 kaynağına göre.)
 - Açık kalan: [308] içindeki "içeriden tanıklık" başlığı 612 ile uyumlu; 611'deki "gelenler insan değildi" ifadesinin konuşmacısı belirlenmedi.
@@ -222,7 +222,7 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - [297] (608–609): 608 metni okunmadı; 609 kısmında "سبعمائة سيف" görüldü. Dört bin / 1300 / 700 ayrılma sayıları 608'de; doğrulanmadı.
 - [301], [306]–[309] bu turda yeniden okunmadı; [309] Muâviye kısmı ص611 ile destekleniyor (önceki not).
 
-## Kalan kontrol — v23 (Şâmile [G] ص608–612)
+## Kalan kontrol — v23 (Şâmile [G] ص608–612) [ESKİ TUR — güncel değil]
 - [297] (608–609): 4000 katılım, cennet/ateş çağrısı, 1300 + iki kez 1000 ayrılma, 700 kalma → ص608 ile destekleniyor. Kalanı: "fiilen engelleme yazılmaz" ifadesi metinde tespit edilmedi (olumsuz iddia, doğrudan kanıt gerektirmez).
 - [301] (608–609): katılım/ayrılma (608), Abdülmelik beyanı ve su (609), Müseyyeb'in vaadi (609) → destekleniyor.
 - [306], [307], [308], [309] (611–612): destekleniyor. [307] düzeltildi: Arapça "مجفف" ve "راجل" → "zırhlı atlılar ve yaya savaşçılar" (v23). Pusu Türk tarafından kurulmuş (فأكمنوا), takip eden Müslümanlar pusuya düşmüştür; metin bunu açıkça belirtmiyordu, bu yüzden değişiklik yapılmadı.
