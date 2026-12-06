@@ -58,3 +58,19 @@ Kök dağınık görüntüler: Mes'ûdî Mürûc (140), Fütûh (35), sınıflan
 
 `kaynakca/`, `degoje_txt/`, `scratch_iiif/`, `qa_v423_v34/` ve kök görüntülerin **artık tek kopyası Drive'da**.
 Yerelde yeniden gerekiyorsa Drive'daki zip'ler indirilip açılmalı. `arsiv_paketle.sh` bu klasörleri bulamaz — sessizce atlar.
+
+---
+
+## Tekrar kontrolü (tez488-arsiv-kontrol dalı)
+
+Kural aynı: silinmeden önce aynı içerikli bir kopyanın depoda kaldığı doğrulandı.
+
+| Silinen | Kalan kopya | Not |
+|---|---|---|
+| `_YEDEK_426_v78.md` | `_YEDEK_426_v79.md` (md5 aynı) | Hiçbir dosya bu yolu göstermiyor |
+| `_YEDEK_426_v80.md` | `Tez426_Kuran_Kissalari_…_Cerceve.md` (md5 aynı) | Hiçbir dosya bu yolu göstermiyor |
+
+**Bilinçli olarak silinmeyenler:**
+- `DIPNOT_HARITASI_428.md` ve `Tez428_duzeltme_kayitlari.md` kökteki kopyaları; `teslim/` içindeki aynı dosyalara bağlı değil, `README`, `ARSIV_DEVIR_NOTU.md` ve `TEZ436_INCELEME_RAPORU.md` kök yolunu gösteriyor.
+- `uploads/` (kullanıcı bırakmaları; yukarıdaki "DOKUNULMADI" kuralı).
+- `duman_testi/shots/` içindeki üç özdeş ekran görüntüsü (klasörün kendi betikleri referans verebilir; ayrıca incelenmeli).
