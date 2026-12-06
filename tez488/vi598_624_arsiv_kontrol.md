@@ -345,3 +345,8 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - [295] (607): Saîd'in "قبح الله الزبير، فإنه قتل جهما" → uyumlu.
 - [296] (607–608): Taberî atfı → uyumlu.
 - Sonuç: 272–296 görüntüyle büyük ölçüde doğrulandı. Tek kısmi ayrıntı: [275] "babası" ayrıntısı. Doc'ta değişiklik gerekmedi.
+
+## Karar — "Paragraf genel notu" (15 dipnot)
+- Kullanıcının baştaki kuralı: dipnot ilgili cümleye taşınır; eşleşen cümle yoksa yerinde bırakılır.
+- Karar: 15 "Paragraf genel notu." dipnotu paragraf sonunda kalır ve etiketli olarak işaretlenir. Yeni bir taşıma yapılmadı.
+- Gerekçe: bu notlar tek bir cümleye ait değil; paragrafın genel yöntem notu. Cümleye zorla bağlamak, eşleşmeyen içeriği yanlış cümleye bağlardı.
