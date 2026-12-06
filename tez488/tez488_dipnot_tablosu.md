@@ -7,14 +7,14 @@ Kaynak: Doc 488 son dışa aktarım (v28). Basılı sayfa = görüntü doğrulam
 | [272] | VI, s. 598 | 598 | — | Uyumlu |  |
 | [273] | VI, s. 599 | 599 | — | Uyumlu |  |
 | [274] | VI, s. 598–599 | 598–599 | — | Uyumlu |  |
-| [275] | VI, s. 599–600 | 599–600 | — | Kısmi | babası ayrıntısı doğrulanmadı |
+| [275] | VI, s. 599–600 | 599–600 | — | Düzeltildi | babası ayrıntısı kaynakta bulundu (basılı 600); Doc düzeltildi (Takip 5) |
 | [276] | VI, s. 600 | 600 | — | Uyumlu |  |
 | [277] | VI, s. 600 | 600 | — | Uyumlu |  |
 | [278] | VI, s. 598–600 | 598–600 | — | Uyumlu | Taberî tarama atfı |
 | [279] | VI, s. 601 | 601 | — | Uyumlu |  |
 | [280] | VI, s. 601–602 | 601–602 | — | Uyumlu |  |
 | [281] | VI, s. 602 | 602 | — | Uyumlu |  |
-| [282] | VI, s. 602 | 602 | — | Uyumlu | eman sancağı ifadesi netleştirilebilir |
+| [282] | VI, s. 602 | 602 | — | Düzeltildi | yorum cümlesi kaldırıldı; eman sancağı kaldırılır bırakıldı (Takip 4) |
 | [283] | VI, s. 602–603 | 602–603 | — | Uyumlu |  |
 | [284] | VI, s. 603 | 603 | — | Uyumlu |  |
 | [285] | VI, s. 601–603 | 601–603 | — | Uyumlu | Taberî tarama atfı |
@@ -76,7 +76,7 @@ Kaynak: Doc 488 son dışa aktarım (v28). Basılı sayfa = görüntü doğrulam
 
 ## Özet
 
-- Uyumlu: 64
-- Kısmi: 1
+- Uyumlu: 63
+- Kısmi: 0
 - Doğrulanmadı: 2
-- Düzeltildi: 2
+- Düzeltildi: 4

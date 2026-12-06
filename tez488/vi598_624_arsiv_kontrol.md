@@ -389,3 +389,8 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - Tek tablo (272–340) tamamlandı: tez488_dipnot_tablosu.md / .csv.
 - Diğer tezlerde [E-VI] tutarlılığı: Drive'da fullText "E-VI" ile 50'den fazla Doc bulundu (Tez 428, 436, 455–487 vb.). Bu görevin kapsamı dışında; bu turda hiçbirine dokunulmadı. Ayrı bir görev olarak ele alınmalı.
 - Repo hijyeni: depoda 206 dosya var, çoğu bu tezle ilgisiz. Silme işlemi yapılmadı; ayrıca onay gerekir.
+
+## Takip 9 — tablo güncellemesi ve Şâmile eşlemesi
+- [275] ve [282] "Kısmi"/"Uyumlu" → "Düzeltildi" (tez488_dipnot_tablosu.md ve .csv). Özet: Uyumlu 63, Kısmi 0, Doğrulanmadı 2, Düzeltildi 4.
+- Şâmile [G] kontrolü: 23833/470 = ج1 ص447, 23833/471 = ج1 ص448; [72] "ss. 447–448" ile uyumlu. 9783/3012 = ج5 ص552, 9783/3013 = ج5 ص553; [233] ve [234] ile uyumlu.
+- Açık: [233] ve [234] ile bazı künye dipnotları "14 Ekim 2026" ve "28 Ekim 2026" kontrol tarihleri veriyor. Kayıt tarihi 10 Ekim 2026'dır; bu tarihler doğrulanmadan kontrol iddiası olarak kullanılmamalıdır.
