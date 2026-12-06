@@ -243,3 +243,10 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - Sayfa başlıkları (OCR): PDF 608, 610, 612 başlıklarında "سنة ١٠٢" (yıl 102) görünüyor; basılı sayfa numarası OCR'da okunamadı.
 - Görüntü çıkarılamadı: sayfa görüntüleri JBIG2 kodlu ve sandbox'ta jbig2dec yok. Basılı sayfa numarası bu yüzden doğrudan doğrulanmadı.
 - Sonuç: Şâmile ص numaraları ile Dâru'l-Maârif Cilt VI PDF sayfa indeksi 608–612 için tutarlı; basılı numaralandırma için görsel doğrulama hâlâ gerekli.
+
+## Wikisource Cilt VII sorusu (örnek okuma: parça 0, 1, 58, 115, 116)
+- Başlık ve içerik yıl 104 ile başlıyor ("ثم دخلت سنة أربع ومائة"). Doc 488'in kapsamı (Hicrî 101–102, Cilt VI s.598–624) bu cildin dışında; doğrudan atıf kaynağı olarak kullanılamaz.
+- Sayfa işareti yok (Dâru'l-Maârif ya da Brill sayfa numarası yok); bu nedenle Doc'taki Arapça sayfa atıflarına kaynak gösterilemez.
+- Transkripsiyonda editoryal hatalar var: "الحراث", "اعلحارث", "فقتل كذك", "قال علي:،" gibi artefaktlar; düzeltilmemiş metin işareti görülüyor.
+- Birebir aktarım: 117 parçanın yalnızca 5'i okundu; referans bir basımla karşılaştırılmadı. Birebir olduğu doğrulanmadı; yalnızca "örnek okumada yazım hataları var" bulgusu kesin.
+- Sonuç: Wikisource Cilt VII, bu tezin Cilt VI atıfları için kaynak olarak kullanılmamalı.
