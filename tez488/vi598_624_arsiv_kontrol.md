@@ -394,3 +394,9 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - [275] ve [282] "Kısmi"/"Uyumlu" → "Düzeltildi" (tez488_dipnot_tablosu.md ve .csv). Özet: Uyumlu 63, Kısmi 0, Doğrulanmadı 2, Düzeltildi 4.
 - Şâmile [G] kontrolü: 23833/470 = ج1 ص447, 23833/471 = ج1 ص448; [72] "ss. 447–448" ile uyumlu. 9783/3012 = ج5 ص552, 9783/3013 = ج5 ص553; [233] ve [234] ile uyumlu.
 - Açık: [233] ve [234] ile bazı künye dipnotları "14 Ekim 2026" ve "28 Ekim 2026" kontrol tarihleri veriyor. Kayıt tarihi 10 Ekim 2026'dır; bu tarihler doğrulanmadan kontrol iddiası olarak kullanılmamalıdır.
+
+## Tarih notu — gelecek tarihli kontrol ifadeleri (karar: yalnızca not)
+- Kullanıcı kararı: Doc metnine dokunulmadı; tarih ifadeleri bu notta işaretlendi.
+- Kullanıcı beyanı: bugünün tarihi 6 Aralık 2026. Sistem tarihi 10 Ekim 2026. Ortam dosya zaman damgaları 6 Aralık gösteriyor. Bu nota göre "14 Ekim 2026" ve "28 Ekim 2026" geçmiş tarihlerdir.
+- Eski yerel Doc kopyasında (681831 bayt) "14 Ekim 2026" ve "28 Ekim 2026" ifadeleri dipnotlarda geçiyor (sayılar grep ile alındı). Güncel export ile tekrar sayılmalı.
+- Bu ifadelerin metin düzeltmesi gerekirse güncel export ile yapılmalıdır.
