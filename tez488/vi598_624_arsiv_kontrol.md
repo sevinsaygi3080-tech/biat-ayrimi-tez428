@@ -297,3 +297,9 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - [340] (622): Taberî tarama atfı → uyumlu.
 - [339] (623–624, madde 6 "fihrist"): GEÇERSİZ ATIF. Basılı 623 "فهرس الموضوعات" (dizin) ve 66–67. yılları, sayfa aralığı 5–118'i gösteriyor; Cilt VI içeriğiyle ilgisi yok. Basılı 622'de "تم الجزء السادس" yazıyor; Cilt VII 623'ten itibaren "ذكر حوادث سنة أربع ومائة" ile başlıyor. Doc'taki "VI, s. 623–624 fihrist" atfı kaldırılmalı/değiştirilmeli.
 - Ek: Cilt VI'nın son metin sayfası basılı 622'dir (Cilt VII başlangıcı basılı 623 — Wikisource Cilt VII'nin yıl 104 başlangıcıyla uyumlu).
+
+## v25 — uygulanan düzeltmeler (kullanıcı "sen seç" onayı)
+- [330]: atıf "VI, s. 621–622, madde 5" oldu; kabul koşulu ("girinceye kadar ahit ve himaye olmadığı şartı") ve شعب عصام yerleşimi eklendi.
+- [339]: "VI, s. 623–624 fihrist" atfı kaldırıldı; basılı 623'ün 66–67. yıl fihristi olduğu ve Cilt VI'nın 622'de bittiği yazıldı.
+- Export: scratch_text/488_v25.txt (734851 bayt). 307 dipnot tanımı, Kûy 0, 15 genel not işareti korundu.
+- Açık kalan doğrulanmamış iddia: [326] "yeni valinin önceki görevlilere dokunmadığı".
