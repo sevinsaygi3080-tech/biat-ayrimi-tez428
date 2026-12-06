@@ -365,3 +365,9 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - Doc ifadesi: "eman sancağı kaldırılır". Arapça "رفع راية الأمان" sözlük karşılığı olarak "eman sancağını kaldırmak/yükseltmek" ile uyumludur.
 - Ancak Doc'un devamındaki "ve ailenin destekçileri dağılır" yorumu Arapça metinde açıkça yoktur; bu bir çıkarımdır.
 - Karar: Doc ifadesi bırakıldı. Dağılma yorumunun kaynakta açık olmadığı Doc'a eklenmedi; bu cümlenin Doc'ta tutulup tutulmayacağı kullanıcı kararına bırakıldı.
+
+## Takip 5 — [275] "babası" ayrıntısı (kaynak bulundu, Doc düzeltildi)
+- Kaynak: basılı 600 (JP2 trm06_0599, PDF dizini 0599). Metin: «ويحك! إنا لا نراك إلا [...] إلا أن أباك قد قتل ... فقتل الأسارى كلهم غير ربيع بن زياد».
+- Sözü söyleyen esir değil, öldürenlerdir (القوم); esire, babasının öldürülmüş olmasını gerekçe göstererek öldüreceklerini söylerler.
+- Doc [275] düzeltildi: "esirlerden birinin … söylemesi" → "öldürenlerin, esirlerden birine babasının öldürülmüş olduğunu gerekçe göstererek öldüreceklerini söylemesi". Replace: 1 oluşum.
+- Ayrıca basılı 599 (PDF 0598) doğrulandı: Muâviye/Vâsıt sahnesinin başlangıcı ve otuz iki esir sayısı görüntüde var.
