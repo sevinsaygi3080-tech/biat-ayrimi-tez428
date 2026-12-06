@@ -398,5 +398,5 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 ## Tarih notu — gelecek tarihli kontrol ifadeleri (karar: yalnızca not)
 - Kullanıcı kararı: Doc metnine dokunulmadı; tarih ifadeleri bu notta işaretlendi.
 - Kullanıcı beyanı: bugünün tarihi 6 Aralık 2026. Sistem tarihi 10 Ekim 2026. Ortam dosya zaman damgaları 6 Aralık gösteriyor. Bu nota göre "14 Ekim 2026" ve "28 Ekim 2026" geçmiş tarihlerdir.
-- Eski yerel Doc kopyasında (681831 bayt) "14 Ekim 2026" ve "28 Ekim 2026" ifadeleri dipnotlarda geçiyor (sayılar grep ile alındı). Güncel export ile tekrar sayılmalı.
+- Güncel Doc 488 (Google Docs find_text, salt okuma, eşleşme toplamı): "14 Ekim 2026" 25 kez; "28 Ekim 2026" 0 kez; "10 Ekim 2026" 41 kez. Eski yerel kopyadaki sayılar (79 ve 2) geçersizdir; güncel kopya esastır.
 - Bu ifadelerin metin düzeltmesi gerekirse güncel export ile yapılmalıdır.
