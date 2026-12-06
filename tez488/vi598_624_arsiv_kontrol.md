@@ -381,3 +381,11 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - Türkçe PDF (1jFZ, dosya 1jFZyH8EJGAWRk2FLI9C-2fjvOAWHFVcl) içindekiler sayfası: "HİCRETİN 101. YILI … 596", "HİCRETİN 102. YILI … 622", "HİCRETİN 103. YILI … 652". Doc'taki [E-VI] tanımı (101. yıl s. 596, 102. yıl s. 622) bu atıflarla uyumludur.
 - Önceki "1jFZ TOC ile uyuşmuyor" karşılaştırması Arapça görüntüyle yapılmıştı; [E-VI] kendi sayfalamasını kullandığı için geçerli bir test değildi. Geçersizdir.
 - Düzeltme: satır 299'daki "Cilt VII başlangıcı basılı 623" ifadesi, 622'deki Cilt VII başlığı ("ذكر حوادث سنة أربع ومائة") ile çelişir. Cilt VII başlığı basılı 622'dedir; 623 fihrist sayfasıdır.
+
+## Takip 4 — güncelleme (karar uygulandı)
+- Kullanıcı "sen seç" dedi. [282] Doc'ta "ve ailenin destekçileri dağılır" yorumu kaldırıldı; "eman sancağı kaldırılır" çevirisi bırakıldı. Doc dışa aktarımı: scratch_text/488_v30.txt.
+
+## Takip 9 — kapsam kararı
+- Tek tablo (272–340) tamamlandı: tez488_dipnot_tablosu.md / .csv.
+- Diğer tezlerde [E-VI] tutarlılığı: Drive'da fullText "E-VI" ile 50'den fazla Doc bulundu (Tez 428, 436, 455–487 vb.). Bu görevin kapsamı dışında; bu turda hiçbirine dokunulmadı. Ayrı bir görev olarak ele alınmalı.
+- Repo hijyeni: depoda 206 dosya var, çoğu bu tezle ilgisiz. Silme işlemi yapılmadı; ayrıca onay gerekir.
