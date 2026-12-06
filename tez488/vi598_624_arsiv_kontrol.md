@@ -316,3 +316,4 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 ## v27 — [305] düzeltmesi
 - "Tahliye emri, taşıma ücreti" kaldırıldı (görüntüde doğrulanmadı). Yerine: "Türk Hakanı’nın yiyecek yardımı ve Hilâl el-Harîrî’nin taşınıp iyileşmesi" (basılı 610: "وأتاهم بطعام", "فاحتمله، فبرأ").
 - Export: scratch_text/488_v27.txt (736111 bayt).
+- v28: [326]'nın gövde metnindeki aynı doğrulanmamış cümle ("Yeni valinin önceki görevlilere dokunmadığı kaydı ...") kaldırıldı. Export: scratch_text/488_v28.txt (735949 bayt).
