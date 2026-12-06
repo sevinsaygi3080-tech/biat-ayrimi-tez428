@@ -1,3 +1,5 @@
+> **UYARI (v23):** Bu dosyadaki "ikinci tur" ve "p0609–p0611 görüntüyle doğrulandı" ifadeleri GEÇERSİZDİR; p0609–p0611 görüntüleri bu iddiaların kaynağı değildir ve açılmamıştır. Güncel doğrulama: Şâmile [G] ص608–612 (bkz. sondaki "Kalan kontrol — v23" ve "Şâmile [G] s.609–612 eşleme" bölümleri). [298] "altıncı tur" uyum iddiası da yeniden kontrol edilmelidir.
+
 # Taberî VI 598–624: arşiv taraması ile özet paragraf kontrolü
 
 Kaynak: archive.org `6_20191118` (Arapça Târîhu'r-rusul ve'l-mülûk, 6. cilt, OCR'li tarama).
@@ -190,3 +192,54 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - Sonuç: Doc 488'in s.608–612 iddialarındaki ad (Türk Hakanı), yiyecek/Semerkant yönü, kale tanığının "kıyamet" sanısı ve [309] serbest bırakılma ifadesi bu metinle uyumlu.
 - Sınırlar: Bu, görüntü değil OCR metin katmanıdır. Sayfa eşleşmesi içerik üzerinden yapıldı; sayfa başlığındaki basılı numara OCR'da okunamadı. Dar al-Ma'arif baskısı ile Doc'un kullandığı "VI, s." numaralaması arasındaki ilişki doğrulanmadı. "ثم انهزم المشركون" ifadesi bu katmanda bulunamadı (OCR).
 - [301] ve [305] "basılı s. 610 / 608–609" iddialarının basım eşleşmesi hâlâ kesinleşmedi.
+
+## Baskı ve sayfa doğrulama notu (yeni)
+- Wikisource "الجزء السادس" (Cilt VI, yıl 66–103) ham metninde 101/102 bölümünde "ترك خاقان", "فكفوه عني، فخلاه", "ظننا أن القيامة قد قامت" var. Sayfa işareti yok; yalnızca bölüm işaretleri. Bu nedenle basılı sayfa numarası bu metinden alınamaz.
+- Wikisource şablonu Brill ciltlerini listeler: ج8 = 65–96, ج9 = 97–130. Cilt VI transkripsiyonunun hangi Brill cildine dayandığı sayfada belirtilmiyor.
+- ج9 taraması (`تاريخ الطبري09.pdf`, 734 sayfa) indirildi; metin katmanı yok; OCR aracı yok. Yıl 102 sayfasının yeri bu yüzden bulunamadı.
+- `uploads/tabariVI_arba_pdf580.png`: basılı sayfa "٥٨٠", başlık "سنة ١٠١". Baskı adı görüntüde okunamadı.
+- Sonuç: s.608–612 sayfa numaraları hâlâ hiçbir baskıda doğrulanmadı. İçerik eşleşmesi iki baskıda var (Dar al-Ma'arif OCR, Wikisource Cilt VI metni).
+
+## Şâmile [G] (Dâru'l-Maârif 2. bsk., 11 c., shamela.ws/book/9783) ile s.609–612 eşleme
+- Doc 488 "Târîhu’t-Taberî" künyesi: Muhammed Ebü’l-Fazl İbrâhim, Dâru’l-Maârif, 2. bsk. 1387/1967, 11 cilt. Şâmile [G] aynı baskıyı kaydeder.
+- Doc'taki "[E-VI]" = Saylık çevirisi, "[B]" = Fıkāhat elektronik metin (basılı neşir kimliği kesinleşmemiş), "yüklenen Arapça VI. cilt taraması" = basılı s.246/247 (Doc 488 satır 298). Yani Doc'ta "VI, s. 609–612" atfının kaynağı açıkça belirtilmiyor.
+- Şâmile sayfa başlıkları (ج6): id 3689 = ص609; 3690 = ص610; 3691 = ص611; 3692 = ص612. Sayfa numarasının basılı sayfa olduğu fiziksel taramayla doğrulanmadı.
+- ص609: Mesîb'in iki adamı gönderdiği ve Kasr'a yaklaşma anlatısı; "قد أجمعنا على تسليم نسائنا" (Abdülmelik b. Dessâr).
+- ص610: "ترك خاقان"، "فأنزلهم قصره"، "الحقوا بسمرقند، لا يرجعوا في آثاركم"، "فخرجوا نحو سمرقند"، "فرجع الترك من الغد". Doc [304] ile uyumlu.
+- ص611: معاوية بن الحجاج'ın yaralanması ve elinin kuruması; "فدفعه سعيد إلى شداد بن خليد الباهلي ليحاسبه ويستأديه". [309]'un Muâviye kısmı destekleniyor. Ayrıca "فمن مثل المسيب" şiiri.
+- ص612 (başı): "فكفوه عني، فخلاه"؛ "ظننا أن القيامة قد قامت". [308] ve [309] destekleniyor.
+- Hâlâ kontrol edilmedi: [297], [298], [300], [302]–[305] iddialarının tam metni bu sayfalara karşı okunmadı; [310] de.
+
+## [297]–[310] Şâmile [G] s.608/609–612 karşılaştırma (v22)
+- Doc 488 v22 (735939 byte) → scratch_text/488_v22.txt.
+- [300] (609): rehinelerin öldürülmesi, iki haberci (Arap/Acem), su engeli → destekleniyor.
+- [302] (610): gece saldırısında geri çekilme, bineğin yaralanması, savaşçıların inmesi, bozgun ("ثم انهزم المشركون") → destekleniyor.
+- [303] (610): münadi emri, takip yasağı, kadın/çocuk/zayıfların taşınması, kırk dirhem → destekleniyor.
+- [304] (610): Türk Hakanı yiyecek, "الحقوا بسمرقند، لا يرجعوا في آثاركم" → destekleniyor.
+- [305] (610): Hilâl el-Harîrî taşınması ve iyileşmesi → destekleniyor. Doc'taki "edisyon doğrulanmamıştır" ifadesi [B]/[E-VI] eşleşmesi için geçerli; Şâmile [G] içerik düzeyinde doğrulandı.
+- [310] (612): "السغد بستان أمير المؤمنين", "لا تتبعوهم", Abdurrahman b. Subh pususu → destekleniyor.
+- [298] (609): Abdülmelik b. Dessâr'ın kadınlar için öldürme beyanı ("قد أجمعنا على تسليم نسائنا وتقديمهم للموت أمامنا") → destekleniyor. Doc'taki "anlaştık" alıntısı Arapça metinde yoktu; "أجمعنا" (karar verdik) ile değiştirildi (v22).
+- [297] (608–609): 608 metni okunmadı; 609 kısmında "سبعمائة سيف" görüldü. Dört bin / 1300 / 700 ayrılma sayıları 608'de; doğrulanmadı.
+- [301], [306]–[309] bu turda yeniden okunmadı; [309] Muâviye kısmı ص611 ile destekleniyor (önceki not).
+
+## Kalan kontrol — v23 (Şâmile [G] ص608–612)
+- [297] (608–609): 4000 katılım, cennet/ateş çağrısı, 1300 + iki kez 1000 ayrılma, 700 kalma → ص608 ile destekleniyor. Kalanı: "fiilen engelleme yazılmaz" ifadesi metinde tespit edilmedi (olumsuz iddia, doğrudan kanıt gerektirmez).
+- [301] (608–609): katılım/ayrılma (608), Abdülmelik beyanı ve su (609), Müseyyeb'in vaadi (609) → destekleniyor.
+- [306], [307], [308], [309] (611–612): destekleniyor. [307] düzeltildi: Arapça "مجفف" ve "راجل" → "zırhlı atlılar ve yaya savaşçılar" (v23). Pusu Türk tarafından kurulmuş (فأكمنوا), takip eden Müslümanlar pusuya düşmüştür; metin bunu açıkça belirtmiyordu, bu yüzden değişiklik yapılmadı.
+- Doc 488 v23 (735946 byte) → scratch_text/488_v23.txt.
+
+## Drive PDF (1jFZ) — kimlik kontrolü (v23)
+- Dosya yeniden indirildi: `google_drive/Tarihut-Taberî 6 (Taberî) (z-library.sk, 1lib.sk, z-lib.sk).pdf` (5388432 byte, 684 sayfa).
+- Künye (PDF 3–4. sayfa): İbn Cerîr et-Taberî, "Tarihu't-Taberî, Taberî Tarihi — Peygamberler ve Hükümdarlar Tarihi, 6. cilt", çeviren Cemalettin Saylık, Ankara Okulu Yayınları, Birinci baskı Eylül 2022, ISBN 978-625-7387-43-9. Yani Doc'taki [E-VI] ile aynı.
+- Bu bir Türkçe çeviridir; Arapça basılı sayfa değildir. Çeviri kendi sayfalamasını kullanır: Hicrî 101. yıl p.596, 102. yıl p.622 (TOC). Doc'taki Arapça "VI, s. 608–612" atıfları ile karıştırılmamalıdır.
+- Öneri: 1jFZ yalnızca Türkçe karşılık kaynağı olarak ([E-VI]) kullanılsın; Arapça sayfa iddialarında kanıt olarak kullanılmasın.
+
+## v24 — [E-VI] kısıtı (kullanıcı onayı)
+- Doc 488 satır 167'deki [E-VI] tanımına eklendi: çeviri yalnızca Türkçe karşılık kaynağıdır; kendi sayfalamasını kullanır (Hicrî 101. yıl s. 596, 102. yıl s. 622); Arapça basılı sayfa atfı olarak kullanılmaz; "VI, s. 608–612" gibi Arapça atıflar [E-VI] ile eşleştirilmez.
+- Yazım hatası ("karfl") fark edildi ve düzeltildi. Export: scratch_text/488_v24.txt (736205 byte).
+
+## Basılı sayfa kontrolü — Dâru'l-Maârif Cilt VI taraması (Internet Archive trm06_text.pdf, 636 PDF sayfası)
+- İçerik eşleşmesi: "فأتاهم ترك خاقان" PDF 608'de; "وأتاه ... ترك خاقان" PDF 610'da; "فكفوه عني، فخلاه" ve "ظننا أن القيامة قد قامت" PDF 612'de. Şâmile ص608/610/612 ile aynı içerik. PDF sayfa indeksi, Şâmile ص numaralarıyla 608–612 arasında örtüşüyor.
+- Sayfa başlıkları (OCR): PDF 608, 610, 612 başlıklarında "سنة ١٠٢" (yıl 102) görünüyor; basılı sayfa numarası OCR'da okunamadı.
+- Görüntü çıkarılamadı: sayfa görüntüleri JBIG2 kodlu ve sandbox'ta jbig2dec yok. Basılı sayfa numarası bu yüzden doğrudan doğrulanmadı.
+- Sonuç: Şâmile ص numaraları ile Dâru'l-Maârif Cilt VI PDF sayfa indeksi 608–612 için tutarlı; basılı numaralandırma için görsel doğrulama hâlâ gerekli.
