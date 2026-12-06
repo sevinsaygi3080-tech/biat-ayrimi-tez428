@@ -688,7 +688,7 @@ Genişletmenin yönü **tek taraflı**: çerçeve tezin iddialarını güçlendi
 | **gdoc** | `1pzr37hSnR1X18sgxml22IWcUcu3TFgxppvnS0OnHDZw` |
 | 426 kayıtları (K1–**31**) | `1aBgVEzAf6PVfcdoQPWUCPE6RGCl1bqJn` |
 
-Yedek: `_YEDEK_426_v75.md` (230.384 B).
+Yedek: `_YEDEK_426_v75.md` [GÜNCEL: repodan kaldırıldı (Takip 9 hijyeni); Drive kopyası: Tez426_Cerceve_v7.5_SUPERSEDED.md] (230.384 B).
 
 ## 5. Sıradaki adımlar
 

@@ -74,3 +74,17 @@ Kural aynı: silinmeden önce aynı içerikli bir kopyanın depoda kaldığı do
 - `DIPNOT_HARITASI_428.md` ve `Tez428_duzeltme_kayitlari.md` kökteki kopyaları; `teslim/` içindeki aynı dosyalara bağlı değil, `README`, `ARSIV_DEVIR_NOTU.md` ve `TEZ436_INCELEME_RAPORU.md` kök yolunu gösteriyor.
 - `uploads/` (kullanıcı bırakmaları; yukarıdaki "DOKUNULMADI" kuralı).
 - `duman_testi/shots/` içindeki üç özdeş ekran görüntüsü (klasörün kendi betikleri referans verebilir; ayrıca incelenmeli).
+
+## Takip 9 — repo hijyeni (tez488-arsiv-kontrol)
+Kural: silinmeden önce Drive'da aynı içerikli kopya md5 ile doğrulanır.
+
+| Silinen | Drive kopyası (md5) | Repo atfı |
+|---|---|---|
+| `_YEDEK_426_v74.md` | `Tez426_Cerceve_SUPERSEDED_v7.4.md` (45a9234a…) | yok |
+| `_YEDEK_426_v75.md` | `Tez426_Cerceve_v7.5_SUPERSEDED.md` (6f7b8252…) | `ARSIV_DEVIR_NOTU.md`, `ARSIV_DEVIR_NOTU_v6.md`, `Tez426_duzeltme_kayitlari.md` yönlendirildi |
+| `_YEDEK_426_v76.md` | `Tez426_v7.7_SUPERSEDED.md` (4e999937…) | yok |
+| `_YEDEK_426_v77.md` | `Tez426_v7.8_SUPERSEDED.md` (8418c3bd…) | yok |
+
+- Drive sürüm adları repo numarasıyla kayık (repo v76 = Drive "v7.7"). Eşleme md5 ile yapıldı.
+- Geri alma: `git show 3cf3c31:_YEDEK_426_vNN.md`.
+- Silinmedi: `Yukleme_Kuyrugu.md` ve iki `.diff`. Drive'da kopyaları yok.

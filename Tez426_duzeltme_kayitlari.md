@@ -1103,7 +1103,7 @@ Bu cümle, tezin kanıt-düzeyi kurallarıyla **çelişmez, onları genişletir*
 **Bir katkıyı yazmak, onu büyütmek değildir — ama sınırlarını da yazmak gerekir.** Bu kayıtta beş katkıya **altı sınır** eşlik ediyor. Çerçeve, katkısını ilk kez kendi ağzıyla söylerken aynı zamanda **ne yapmadığını** da söylüyor. Bu, tezin “uydurma hükmü kurulmaz” kuralının çerçeve düzeyindeki karşılığıdır: bir aracın gücünü ilan etmek, o aracın sınırını ilan etmeden **eksik** kalır.
 
 ### Doğrulama
-Yeni `§2.0` (satır 28–57), `§2` (satır 59) öncesinde. `§6.3`'teki kapanış notu güncellendi (`§2.0`'a atıf eklendi). Dosya **235.737 B**; yedek `_YEDEK_426_v75.md` (230.384 B) alındı.
+Yeni `§2.0` (satır 28–57), `§2` (satır 59) öncesinde. `§6.3`'teki kapanış notu güncellendi (`§2.0`'a atıf eklendi). Dosya **235.737 B**; yedek `_YEDEK_426_v75.md` [GÜNCEL: repodan kaldırıldı (Takip 9 hijyeni); Drive kopyası: Tez426_Cerceve_v7.5_SUPERSEDED.md] (230.384 B) alındı.
 
 ---
 
