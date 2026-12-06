@@ -350,3 +350,9 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - Kullanıcının baştaki kuralı: dipnot ilgili cümleye taşınır; eşleşen cümle yoksa yerinde bırakılır.
 - Karar: 15 "Paragraf genel notu." dipnotu paragraf sonunda kalır ve etiketli olarak işaretlenir. Yeni bir taşıma yapılmadı.
 - Gerekçe: bu notlar tek bir cümleye ait değil; paragrafın genel yöntem notu. Cümleye zorla bağlamak, eşleşmeyen içeriği yanlış cümleye bağlardı.
+
+## Takip 2 — [310] alıntısı (karar)
+- Basılı 612 görüntüsünde Sa'îd'in sözü: «لا تتبعوهم؛ فإن السغد بستان أمير المؤمنين». [310] dipnotu bu sayfaya atıf yapar; alıntı doğru sayfada.
+- Basılı 614'teki «فنادى منادى سعيد: لا تطلبوهم» münadinin emridir; [310] ile ilgisi yoktur, değiştirilmeyecektir.
+- Doc 488 [310] dipnotunda Arapça alıntı yoktur (v28 dışa aktarımında «تتبع» 0 sonuç). Doc'ta değişiklik yapılmadı.
+- Önceki "614'te لا تطلبوهم yerine" notu yanlıştı; geçersizdir.
