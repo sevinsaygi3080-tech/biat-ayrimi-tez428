@@ -262,3 +262,13 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - Basılı 613: "فكفّوهم ووزّعوهم" (613) → [313]–[314] civarı ile uyumlu; ayrıntılı eşleme yapılmadı.
 - Şâmile [G] ص608–612 numaraları basılı numaralarla eşleşiyor (görsel olarak doğrulandı).
 - Doc'taki atıf mantığı: "basılı s." atıfları basılı sayfa numarasıdır; PDF dizini kullanılmamalı.
+
+## Basılı 613–614 dipnot eşlemesi (JP2 görüntüleri: trm06_0612.jpg = basılı 613, trm06_0613.jpg = basılı 614)
+- [310] (612): "بستان أمير المؤمنين" ve "لا تتبعوهم" basılı 612'de → uyumlu.
+- [311] (613–614, madde 3): "بستان أمير المؤمنين" 614'te tekrar ediyor; "ردّ ذراري السبي" ve "فعفا عنكم ولم يستأصلكم" 614'te; El-Hecrî'nin kınlı kılıç benzetmesi 614'te → uyumlu.
+- [312] (613–614, madde 4): "ياسورة لا تسمعن" ve "ثم يتحصن في بعض هذه القلاع" (koşullu tehdit) 614'te → uyumlu; gerçekleşmiş ayaklanma değil.
+- [313] (613, madde 1): "قال قوم: بل انكشف الترك" farklı olay sırası; "غيضة" (koruluk), "أعجلوه عن الركوب" → uyumlu.
+- [314] (613, madde 2): "أخرجت جاريته حناء" ("câriye"), "فبكت أهل العسكر" → uyumlu.
+- [315] (614, madde 5): "ثم دعا في مجلسه بلبن"، "خلط بالذهب"، "عاش حيان أربعة أيام ومات في اليوم الرابع" → süt ve dördüncü gün uyumlu.
+- [316] (613–614): Taberî tarama atfı; görüntüyle uyumlu.
+- Sonuç: 310–316 görüntüyle destekleniyor. Doc'ta değişiklik gerekmedi. Doğrulanmamış yan iddia: "Saîd'in altını sütle içirdiği" ifadesi 614'te "بلبن" ile örtüşüyor (uyumlu).
