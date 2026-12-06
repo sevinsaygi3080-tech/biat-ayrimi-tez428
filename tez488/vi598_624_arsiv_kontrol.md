@@ -307,3 +307,8 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 ## v26 — [326] düzeltmesi
 - [326] içindeki "Yeni valinin önceki görevlilere dokunmadığı kaydı ..." cümlesi kaldırıldı (basılı 619–620 görüntülerinde bulunamadı; doğrulanmamış iddia).
 - Export: scratch_text/488_v26.txt (736136 bayt).
+
+## Doğrulanmamış iddialar — görüntü kontrolü (v26 sonrası)
+- [297] (608–609): "kimsenin ayrılmadığı ve ölüm üzerine biat" son aşamayla ilgili (609: "فلم يفارقه أحد؛ وبايعوه على الموت") → doğru. Ara aşamalarda "فاعتزل" ile kendiliğinden ayrılma (1300; 1000; 1000) var, engelleme ifadesi yok → "fiilen engellendiği yazılmaz" olumsuz iddiası bu sayfalarda doğrulandı. Değişiklik yok.
+- [305] (610): Hilâl el-Harîrî'nin kurtarılması ("فاحتمله، فبرأ") ve Türk Hakanı'nın yiyecek yardımı ("وأتاهم بطعام") görüldü. "Taşıma ücreti" görüntüde bulunamadı → KISMEN DOĞRULANDI; ifade gözden geçirilmeli.
+- [309] (611–612): Muâviye b. Haccâc'ın yaralanması, Şeddâd'a teslim ("فأخذ به سعيد إلى شداد"), mali talep ("ويستأديه") ve "فكفوه عني، فخلاه" görüldü; miktar verilmemiş → DOĞRULANDI.
