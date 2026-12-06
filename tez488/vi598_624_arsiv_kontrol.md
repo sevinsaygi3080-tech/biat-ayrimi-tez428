@@ -356,3 +356,12 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - Basılı 614'teki «فنادى منادى سعيد: لا تطلبوهم» münadinin emridir; [310] ile ilgisi yoktur, değiştirilmeyecektir.
 - Doc 488 [310] dipnotunda Arapça alıntı yoktur (v28 dışa aktarımında «تتبع» 0 sonuç). Doc'ta değişiklik yapılmadı.
 - Önceki "614'te لا تطلبوهم yerine" notu yanlıştı; geçersizdir.
+
+## Takip 3 — [313]–[314] alıntıları (görüntü kontrolü)
+- Basılı 613 görüntüsünde beş alıntı da bulundu: «بل انكشف الترك» (satır 1), «غيضة» (satır 4), «أعجلوه عن الركوب», «أخرجت جاريته حناء», «فبكت أهل العسكر». Önceki "613'te bulunamadı" notu yanlıştı; geçersizdir.
+- Doc 488 [313]–[314] dipnotlarında Arapça alıntı yoktur (yalnızca Türkçe özet). Doc'ta silinecek alıntı yoktur; değişiklik yapılmadı.
+
+## Takip 4 — [282] «فرفع لهم راية الأمان» (karar)
+- Doc ifadesi: "eman sancağı kaldırılır". Arapça "رفع راية الأمان" sözlük karşılığı olarak "eman sancağını kaldırmak/yükseltmek" ile uyumludur.
+- Ancak Doc'un devamındaki "ve ailenin destekçileri dağılır" yorumu Arapça metinde açıkça yoktur; bu bir çıkarımdır.
+- Karar: Doc ifadesi bırakıldı. Dağılma yorumunun kaynakta açık olmadığı Doc'a eklenmedi; bu cümlenin Doc'ta tutulup tutulmayacağı kullanıcı kararına bırakıldı.
