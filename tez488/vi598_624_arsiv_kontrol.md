@@ -312,3 +312,7 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - [297] (608–609): "kimsenin ayrılmadığı ve ölüm üzerine biat" son aşamayla ilgili (609: "فلم يفارقه أحد؛ وبايعوه على الموت") → doğru. Ara aşamalarda "فاعتزل" ile kendiliğinden ayrılma (1300; 1000; 1000) var, engelleme ifadesi yok → "fiilen engellendiği yazılmaz" olumsuz iddiası bu sayfalarda doğrulandı. Değişiklik yok.
 - [305] (610): Hilâl el-Harîrî'nin kurtarılması ("فاحتمله، فبرأ") ve Türk Hakanı'nın yiyecek yardımı ("وأتاهم بطعام") görüldü. "Taşıma ücreti" görüntüde bulunamadı → KISMEN DOĞRULANDI; ifade gözden geçirilmeli.
 - [309] (611–612): Muâviye b. Haccâc'ın yaralanması, Şeddâd'a teslim ("فأخذ به سعيد إلى شداد"), mali talep ("ويستأديه") ve "فكفوه عني، فخلاه" görüldü; miktar verilmemiş → DOĞRULANDI.
+
+## v27 — [305] düzeltmesi
+- "Tahliye emri, taşıma ücreti" kaldırıldı (görüntüde doğrulanmadı). Yerine: "Türk Hakanı’nın yiyecek yardımı ve Hilâl el-Harîrî’nin taşınıp iyileşmesi" (basılı 610: "وأتاهم بطعام", "فاحتمله، فبرأ").
+- Export: scratch_text/488_v27.txt (736111 bayt).
