@@ -62,7 +62,7 @@ Kaynak: Doc 488 son dışa aktarım (v28). Basılı sayfa = görüntü doğrulam
 | [327] | VI, s. 620 | 619–620 | — | Uyumlu |  |
 | [328] | VI, s. 619–620 | 619–620 | — | Uyumlu |  |
 | [329] | VI, s. 621 | 621 | — | Uyumlu |  |
-| [330] | VI, s. 621–622 | 621 | — | Uyumlu |  |
+| [330] | VI, s. 621–622 | 621–622 | — | Düzeltildi | v25: kabul koşulu eklendi |
 | [331] | VI, s. 620–621 | 621 | — | Uyumlu |  |
 | [332] | VI, s. 620–621 | 621 | — | Uyumlu |  |
 | [333] | VI, s. 621 | 621 | — | Uyumlu |  |
@@ -76,7 +76,7 @@ Kaynak: Doc 488 son dışa aktarım (v28). Basılı sayfa = görüntü doğrulam
 
 ## Özet
 
-- Uyumlu: 65
+- Uyumlu: 64
 - Kısmi: 1
 - Doğrulanmadı: 2
-- Düzeltildi: 1
+- Düzeltildi: 2
