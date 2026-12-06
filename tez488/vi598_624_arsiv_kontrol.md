@@ -295,7 +295,7 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - [337] (622, madde 4): Kârzenc "ثلاث خصال": Saîd'i öldürme, Şâş nehri, "مضيتم إلى سوياب" → uyumlu; üçüncü önerinin "taviz" olarak okunması yorum.
 - [338] (622, madde 5): Dîvâştî "حصن أبغر", Kârzenc ve Soğd "خجندة" → uyumlu.
 - [340] (622): Taberî tarama atfı → uyumlu.
-- [339] (623–624, madde 6 "fihrist"): GEÇERSİZ ATIF. Basılı 623 "فهرس الموضوعات" (dizin) ve 66–67. yılları, sayfa aralığı 5–118'i gösteriyor; Cilt VI içeriğiyle ilgisi yok. Basılı 622'de "تم الجزء السادس" yazıyor; Cilt VII 623'ten itibaren "ذكر حوادث سنة أربع ومائة" ile başlıyor. Doc'taki "VI, s. 623–624 fihrist" atfı kaldırılmalı/değiştirilmeli.
+- [339] (623–624, madde 6 "fihrist"): DÜZELTİLDİ (v25) — fihrist atfı kaldırıldı; güncel durum bu satırdır. Basılı 623 "فهرس الموضوعات" (dizin) ve 66–67. yılları, sayfa aralığı 5–118'i gösteriyor; Cilt VI içeriğiyle ilgisi yok. Basılı 622'de "تم الجزء السادس" yazıyor; Cilt VII 623'ten itibaren "ذكر حوادث سنة أربع ومائة" ile başlıyor. Doc'taki "VI, s. 623–624 fihrist" atfı kaldırılmalı/değiştirilmeli.
 - Ek: Cilt VI'nın son metin sayfası basılı 622'dir (Cilt VII başlangıcı basılı 623 — Wikisource Cilt VII'nin yıl 104 başlangıcıyla uyumlu).
 
 ## v25 — uygulanan düzeltmeler (kullanıcı "sen seç" onayı)
