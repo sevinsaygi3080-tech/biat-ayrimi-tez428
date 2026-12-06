@@ -376,3 +376,8 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - Görüntü: trm06_pdf0623.jpg (PDF dizini 0623 = basılı 624). Sayfa bir fihrist (dizin) sayfasıdır; yıl başlıkları ve girişler 119, 119–127, 128–138, 138–139, 140–148, 148–149, 150, 151–162, 162–165, 165–166, 166 gibi sayfa aralıkları veriyor.
 - Bu aralıklar 598–622 ile örtüşmez; 624 hiçbir Doc atfını (598–622) desteklemez ve kanıt olarak kullanılmamalıdır.
 - Doc'ta değişiklik gerekmedi. [339] düzeltmesi (v25) zaten fihrist atfını kaldırmıştı.
+
+## Takip 7 — [E-VI] "102. yıl s. 622" atfı (karar: değişiklik yok)
+- Türkçe PDF (1jFZ, dosya 1jFZyH8EJGAWRk2FLI9C-2fjvOAWHFVcl) içindekiler sayfası: "HİCRETİN 101. YILI … 596", "HİCRETİN 102. YILI … 622", "HİCRETİN 103. YILI … 652". Doc'taki [E-VI] tanımı (101. yıl s. 596, 102. yıl s. 622) bu atıflarla uyumludur.
+- Önceki "1jFZ TOC ile uyuşmuyor" karşılaştırması Arapça görüntüyle yapılmıştı; [E-VI] kendi sayfalamasını kullandığı için geçerli bir test değildi. Geçersizdir.
+- Düzeltme: satır 299'daki "Cilt VII başlangıcı basılı 623" ifadesi, 622'deki Cilt VII başlığı ("ذكر حوادث سنة أربع ومائة") ile çelişir. Cilt VII başlığı basılı 622'dedir; 623 fihrist sayfasıdır.
