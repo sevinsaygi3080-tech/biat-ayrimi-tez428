@@ -303,3 +303,7 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - [339]: "VI, s. 623–624 fihrist" atfı kaldırıldı; basılı 623'ün 66–67. yıl fihristi olduğu ve Cilt VI'nın 622'de bittiği yazıldı.
 - Export: scratch_text/488_v25.txt (734851 bayt). 307 dipnot tanımı, Kûy 0, 15 genel not işareti korundu.
 - Açık kalan doğrulanmamış iddia: [326] "yeni valinin önceki görevlilere dokunmadığı".
+
+## v26 — [326] düzeltmesi
+- [326] içindeki "Yeni valinin önceki görevlilere dokunmadığı kaydı ..." cümlesi kaldırıldı (basılı 619–620 görüntülerinde bulunamadı; doğrulanmamış iddia).
+- Export: scratch_text/488_v26.txt (736136 bayt).
