@@ -371,3 +371,8 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - Sözü söyleyen esir değil, öldürenlerdir (القوم); esire, babasının öldürülmüş olmasını gerekçe göstererek öldüreceklerini söylerler.
 - Doc [275] düzeltildi: "esirlerden birinin … söylemesi" → "öldürenlerin, esirlerden birine babasının öldürülmüş olduğunu gerekçe göstererek öldüreceklerini söylemesi". Replace: 1 oluşum.
 - Ayrıca basılı 599 (PDF 0598) doğrulandı: Muâviye/Vâsıt sahnesinin başlangıcı ve otuz iki esir sayısı görüntüde var.
+
+## Takip 6 — basılı 624 (fihrist)
+- Görüntü: trm06_pdf0623.jpg (PDF dizini 0623 = basılı 624). Sayfa bir fihrist (dizin) sayfasıdır; yıl başlıkları ve girişler 119, 119–127, 128–138, 138–139, 140–148, 148–149, 150, 151–162, 162–165, 165–166, 166 gibi sayfa aralıkları veriyor.
+- Bu aralıklar 598–622 ile örtüşmez; 624 hiçbir Doc atfını (598–622) desteklemez ve kanıt olarak kullanılmamalıdır.
+- Doc'ta değişiklik gerekmedi. [339] düzeltmesi (v25) zaten fihrist atfını kaldırmıştı.
