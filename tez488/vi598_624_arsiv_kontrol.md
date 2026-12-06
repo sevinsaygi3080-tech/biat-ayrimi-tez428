@@ -272,3 +272,28 @@ Sonuç: [286]–[296] bu oturumda görüntüyle doğrulandı. [298] ve [290] gib
 - [315] (614, madde 5): "ثم دعا في مجلسه بلبن"، "خلط بالذهب"، "عاش حيان أربعة أيام ومات في اليوم الرابع" → süt ve dördüncü gün uyumlu.
 - [316] (613–614): Taberî tarama atfı; görüntüyle uyumlu.
 - Sonuç: 310–316 görüntüyle destekleniyor. Doc'ta değişiklik gerekmedi. Doğrulanmamış yan iddia: "Saîd'in altını sütle içirdiği" ifadesi 614'te "بلبن" ile örtüşüyor (uyumlu).
+
+## Basılı 615–624 görsel eşleme (JP2: trm06_pdf0614..0622.jpg = basılı 615..623; dosya adı = PDF dizini, basılı = dizin+1)
+- [317] (615, madde 6): İbn Hübeyre'nin "Mühelleb ailesinin malları" sözü, danışmanın kuşkusu → 615'te "إنه إنما وجهه لحيازة أموال بني المهلب" ve "أعجب من الأول" → uyumlu.
+- [318] (615): "فيما ذكر علي بن محمد" merkez aktarımı → uyumlu.
+- [319] (616, madde 1): "فلم يلبث أن جاءه عزل ابن هبيرة عماله" → uyumlu.
+- [320]/[321] (616–617): "نحن نعرفهم" (Rabîa ve Yemen), "إن لنا في أنفسنا وتجارتنا شغلا" , "فخلى سبيلهم" → uyumlu.
+- [322] (617, madde 3): Yezîd b. Ebî Müslim öldürülmesi; "وضع الجزية على رقابهم" → uyumlu.
+- [323] (617, madde 4): "إنا لم نخلع أيدينا من الطاعة"; halifenin "لم أرض ما صنع" → uyumlu.
+- [324] (618, madde 5): yıl sonu görevliler listesi; "وعلى خراسان سعيد خذينة" → uyumlu.
+- [326] (619–620, madde 1): Saîd Huzeyne azli, "فبلغ الناس عزله", "وخلف بسمرقند ألف فارس", Haraşî atanması → uyumlu. "Yeni valinin önceki görevlilere dokunmadığı" kaydı bu sayfalarda görülmedi → doğrulanmadı.
+- [327] (620, madde 2): "كتب إلى يزيد بن عبد الملك بأسماء من أبلى يوم العقر، ولم يذكر الحرشي" → uyumlu.
+- [328] (619–620): Taberî tarama atfı → uyumlu.
+- [329] (621, madde 4): Soğdluların kalma önerisi: "واضمنوا له خراج ... يكونون في يديه رهائن" → uyumlu.
+- [330] (621, madde 5): DÜZELTME GEREKİR. Doc "kabul, güvence şartları ve güvenli yerleşim anlatılmaz" diyor; 622'de Fergana hükümdarının kabulü (فأرغه لنا... نعم)、 "وليس لكم علي عهد ولا جوار حتى تدخلوه" koşulu ve "شعب عصام" yerleşim alanı açıkça anlatılıyor. Bu ifade düzeltilmeli.
+- [331] (620–621, madde 3): "ولكن بنصر الله وعز الإسلام" ve "لا حول ولا قوة إلا بالله" → uyumlu.
+- [332] (620, madde 6): "أبي بكر بن محمد بن عمرو بن حزم وعثمان بن حيان المري" → uyumlu.
+- [333] (621): Taberî tarama atfı; kalma, bağışlanma talebi ve Hucende önerileri → uyumlu.
+- [334] (622, madde 1): "لا تدخل هؤلاء الشياطين مدينتك"; "أجلوني أربعين يوما ... عشرين يوما" → uyumlu.
+- [335] (622, madde 2): "وليس لكم علي عهد ولا جوار حتى تدخلوه" → uyumlu.
+- [336] (622, madde 3): "وقد قيل: إن ابن هبيرة بعث إليهم" → uyumlu.
+- [337] (622, madde 4): Kârzenc "ثلاث خصال": Saîd'i öldürme, Şâş nehri, "مضيتم إلى سوياب" → uyumlu; üçüncü önerinin "taviz" olarak okunması yorum.
+- [338] (622, madde 5): Dîvâştî "حصن أبغر", Kârzenc ve Soğd "خجندة" → uyumlu.
+- [340] (622): Taberî tarama atfı → uyumlu.
+- [339] (623–624, madde 6 "fihrist"): GEÇERSİZ ATIF. Basılı 623 "فهرس الموضوعات" (dizin) ve 66–67. yılları, sayfa aralığı 5–118'i gösteriyor; Cilt VI içeriğiyle ilgisi yok. Basılı 622'de "تم الجزء السادس" yazıyor; Cilt VII 623'ten itibaren "ذكر حوادث سنة أربع ومائة" ile başlıyor. Doc'taki "VI, s. 623–624 fihrist" atfı kaldırılmalı/değiştirilmeli.
+- Ek: Cilt VI'nın son metin sayfası basılı 622'dir (Cilt VII başlangıcı basılı 623 — Wikisource Cilt VII'nin yıl 104 başlangıcıyla uyumlu).
